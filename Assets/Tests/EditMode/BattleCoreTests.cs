@@ -12,7 +12,7 @@ using Object = UnityEngine.Object;
 
 namespace TowerDefense.Tests.EditMode
 {
-    // Bộ kiểm thử đơn vị phân hệ Trận đấu (Phú phụ trách — UT_09 đến UT_15, UT_18 đến UT_20).
+    // Bộ kiểm thử đơn vị phân hệ Trận đấu (Phú phụ trách — UT_P01 đến UT_P10).
     public class BattleCoreTests
     {
         // GameObject tạo trong từng ca kiểm thử, hủy ở TearDown để Scene Editor luôn sạch.
@@ -61,9 +61,9 @@ namespace TowerDefense.Tests.EditMode
             return baseHealth;
         }
 
-        // UT_09: Công thức sinh Wave dự phòng khớp bảng dữ liệu 20 Wave (Wave 1: 5 con/100 HP; Wave 20: 24 con/955 HP).
+        // UT_P01: Công thức sinh Wave dự phòng khớp bảng dữ liệu 20 Wave (Wave 1: 5 con/100 HP; Wave 20: 24 con/955 HP).
         [Test]
-        public void UT09_WaveConfig_CreateScaled_MatchesWave1AndWave20()
+        public void UT_P01_WaveConfig_CreateScaled_MatchesWave1AndWave20()
         {
             WaveConfig w1 = WaveConfig.CreateScaled(1);
             WaveConfig w20 = WaveConfig.CreateScaled(20);
@@ -74,9 +74,9 @@ namespace TowerDefense.Tests.EditMode
             Assert.AreEqual(955, w20.EnemyHealth);
         }
 
-        // UT_10: Observer thống kê đếm đúng số quái diệt, cộng vàng và bỏ qua vàng âm.
+        // UT_P02: Observer thống kê đếm đúng số quái diệt, cộng vàng và bỏ qua vàng âm.
         [Test]
-        public void UT10_BattleStatisticsObserver_AccumulatesCorrectly()
+        public void UT_P02_BattleStatisticsObserver_AccumulatesCorrectly()
         {
             var stats = new BattleStatisticsObserver();
 
@@ -90,9 +90,9 @@ namespace TowerDefense.Tests.EditMode
             Assert.AreEqual(50, stats.TotalGoldEarned);
         }
 
-        // UT_11: CombatRegistry gỡ quái đã chết khỏi danh sách sống và phát OnEnemyKilled đúng số vàng.
+        // UT_P03: CombatRegistry gỡ quái đã chết khỏi danh sách sống và phát OnEnemyKilled đúng số vàng.
         [Test]
-        public void UT11_CombatRegistry_NotifiesKilledAndRemovesEnemy()
+        public void UT_P03_CombatRegistry_NotifiesKilledAndRemovesEnemy()
         {
             var enemy = new MockEnemy(100, Vector3.zero);
             int receivedGold = 0;
@@ -114,9 +114,9 @@ namespace TowerDefense.Tests.EditMode
             Assert.AreEqual(25, receivedGold);
         }
 
-        // UT_12: ClearAll() xóa sạch danh sách tĩnh khi Restart.
+        // UT_P04: ClearAll() xóa sạch danh sách tĩnh khi Restart.
         [Test]
-        public void UT12_CombatRegistry_ClearAll_ResetsRegistry()
+        public void UT_P04_CombatRegistry_ClearAll_ResetsRegistry()
         {
             CombatRegistry.RegisterEnemy(new MockEnemy(100, Vector3.zero));
             CombatRegistry.RegisterEnemy(new MockEnemy(150, Vector3.one));
@@ -128,9 +128,9 @@ namespace TowerDefense.Tests.EditMode
             Assert.IsFalse(CombatRegistry.IsInputLocked);
         }
 
-        // UT_13: Thiếu Enemy Prefab thì StartNextWave() báo lỗi và KHÔNG chạy Wave (tránh trận "tự thắng" khi không có quái).
+        // UT_P05: Thiếu Enemy Prefab thì StartNextWave() báo lỗi và KHÔNG chạy Wave (tránh trận "tự thắng" khi không có quái).
         [Test]
-        public void UT13_EnemySpawner_StartNextWave_RejectsMissingEnemyPrefab()
+        public void UT_P05_EnemySpawner_StartNextWave_RejectsMissingEnemyPrefab()
         {
             EnemySpawner spawner = CreateSpawner();
 
@@ -141,9 +141,9 @@ namespace TowerDefense.Tests.EditMode
             Assert.IsFalse(GetSpawnerFlag(spawner, "isWaveRunning"));
         }
 
-        // UT_14: Đã gán Enemy Prefab thì vượt qua bước kiểm tra Prefab và đi tới bước kiểm tra Waypoints rỗng.
+        // UT_P06: Đã gán Enemy Prefab thì vượt qua bước kiểm tra Prefab và đi tới bước kiểm tra Waypoints rỗng.
         [Test]
-        public void UT14_EnemySpawner_StartNextWave_ChecksWaypointsAfterPrefab()
+        public void UT_P06_EnemySpawner_StartNextWave_ChecksWaypointsAfterPrefab()
         {
             EnemySpawner spawner = CreateSpawner();
             var enemyGo = new GameObject("TestEnemy");
@@ -157,9 +157,9 @@ namespace TowerDefense.Tests.EditMode
             Assert.IsFalse(GetSpawnerFlag(spawner, "isWaveRunning"));
         }
 
-        // UT_15: StopWaves() hạ cờ isWaveRunning/isSpawning (dùng khi thua để Wave không tự chuyển đợt) và gọi lặp lại vẫn an toàn.
+        // UT_P07: StopWaves() hạ cờ isWaveRunning/isSpawning (dùng khi thua để Wave không tự chuyển đợt) và gọi lặp lại vẫn an toàn.
         [Test]
-        public void UT15_EnemySpawner_StopWaves_ResetsRunningFlags()
+        public void UT_P07_EnemySpawner_StopWaves_ResetsRunningFlags()
         {
             EnemySpawner spawner = CreateSpawner();
             SpawnerField("isWaveRunning").SetValue(spawner, true);
@@ -172,9 +172,9 @@ namespace TowerDefense.Tests.EditMode
             Assert.DoesNotThrow(() => spawner.StopWaves());
         }
 
-        // UT_18: BaseHealth.TakeDamage trừ máu, báo OnHealthChanged (hiện tại, tối đa) và bỏ qua sát thương ≤ 0.
+        // UT_P08: BaseHealth.TakeDamage trừ máu, báo OnHealthChanged (hiện tại, tối đa) và bỏ qua sát thương ≤ 0.
         [Test]
-        public void UT18_BaseHealth_TakeDamage_UpdatesHealthAndIgnoresInvalidDamage()
+        public void UT_P08_BaseHealth_TakeDamage_UpdatesHealthAndIgnoresInvalidDamage()
         {
             BaseHealth baseHealth = CreateBase();
 
@@ -207,10 +207,10 @@ namespace TowerDefense.Tests.EditMode
             Assert.IsTrue(baseHealth.IsAlive);
         }
 
-        // UT_19: Máu căn cứ về 0 thì phát OnBaseDestroyed đúng một lần (căn cứ cho R13 - Thua),
+        // UT_P09: Máu căn cứ về 0 thì phát OnBaseDestroyed đúng một lần (căn cứ cho R13 - Thua),
         // máu không âm và sát thương sau đó bị bỏ qua.
         [Test]
-        public void UT19_BaseHealth_FiresBaseDestroyedOnlyOnceAtZero()
+        public void UT_P09_BaseHealth_FiresBaseDestroyedOnlyOnceAtZero()
         {
             BaseHealth baseHealth = CreateBase();
 
@@ -233,10 +233,10 @@ namespace TowerDefense.Tests.EditMode
             Assert.AreEqual(1, destroyedCount);
         }
 
-        // UT_20: EnemyHealth bị hạ thì gỡ khỏi AliveEnemies, phát OnEnemyKilled đúng số vàng đã Configure
+        // UT_P10: EnemyHealth bị hạ thì gỡ khỏi AliveEnemies, phát OnEnemyKilled đúng số vàng đã Configure
         // và chỉ phát một lần dù tiếp tục nhận sát thương.
         [Test]
-        public void UT20_EnemyHealth_Die_NotifiesRewardOnceAndUnregisters()
+        public void UT_P10_EnemyHealth_Die_NotifiesRewardOnceAndUnregisters()
         {
             var go = new GameObject("TestEnemy");
             createdObjects.Add(go);
