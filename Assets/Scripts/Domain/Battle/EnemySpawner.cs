@@ -21,8 +21,8 @@ namespace TowerDefense.Domain.Battle
         [SerializeField] private EnemyMovement enemyPrefab;
         [SerializeField] private Transform[] waypoints;
 
-        [Header("Cấu hình 20 Wave")]
-        [SerializeField] private int totalWaves = 20;
+        [Header("Cấu hình đợt quái")]
+        [SerializeField, Min(1)] private int totalWaves = 20;
         [SerializeField] private int secondsBetweenWaves = 5;
 
         private WaveConfig[] waveConfigs;
@@ -40,8 +40,9 @@ namespace TowerDefense.Domain.Battle
             if (Instance == null) Instance = this;
             else { Destroy(gameObject); return; }
 
-            waveConfigs = WaveConfigLoader.LoadWaves(totalWaves);
-            totalWaves = waveConfigs.Length;
+            int requestedWaves = Mathf.Max(1, totalWaves);
+            waveConfigs = WaveConfigLoader.LoadWaves(requestedWaves);
+            totalWaves = Mathf.Min(requestedWaves, waveConfigs.Length);
         }
 
         private void OnDestroy()
