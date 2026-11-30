@@ -396,8 +396,8 @@
         <mxCell id="7x-7YJkymmUlcPTFhkfi-165" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="1: TakeDamage(damage)  (từ Projectile)" vertex="1">
           <mxGeometry height="18" width="257" x="278" y="890" as="geometry" />
         </mxCell>
-        <mxCell id="7x-7YJkymmUlcPTFhkfi-166" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="2: currentHealth == 0 → Die()" vertex="1">
-          <mxGeometry height="22" width="199" x="436" y="922" as="geometry" />
+        <mxCell id="7x-7YJkymmUlcPTFhkfi-166" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="2: hp == 0 → Die()  (BR06: thưởng 1 lần)" vertex="1">
+          <mxGeometry height="22" width="230" x="436" y="922" as="geometry" />
         </mxCell>
         <mxCell id="7x-7YJkymmUlcPTFhkfi-167" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="3: NotifyEnemyKilled(this, goldReward = 25)" vertex="1">
           <mxGeometry height="18" width="289" x="400" y="949" as="geometry" />
@@ -465,10 +465,10 @@
         <mxCell id="7x-7YJkymmUlcPTFhkfi-188" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="20: «event» OnGameEnded(true, summary) → ShowEndScreen → winPanel" vertex="1">
           <mxGeometry height="18" width="430" x="1560" y="1845" as="geometry" />
         </mxCell>
-        <mxCell id="7x-7YJkymmUlcPTFhkfi-189" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;fontStyle=2;" value="[máu căn cứ về 0 — Thua (R13)]" vertex="1">
+        <mxCell id="7x-7YJkymmUlcPTFhkfi-189" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;fontStyle=2;" value="[máu căn cứ về 0 — Thua (BR08)]" vertex="1">
           <mxGeometry height="22" width="206" x="872" y="1434" as="geometry" />
         </mxCell>
-        <mxCell id="7x-7YJkymmUlcPTFhkfi-190" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;fontStyle=2;" value="[hết wave cuối, căn cứ còn máu — Thắng (R14)]" vertex="1">
+        <mxCell id="7x-7YJkymmUlcPTFhkfi-190" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;fontStyle=2;" value="[hết wave cuối, căn cứ còn máu — Thắng (BR09)]" vertex="1">
           <mxGeometry height="22" width="302" x="818" y="1670" as="geometry" />
         </mxCell>
         <mxCell id="7x-7YJkymmUlcPTFhkfi-191" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="21: click [Chơi lại] → OnRestartClicked()" vertex="1">

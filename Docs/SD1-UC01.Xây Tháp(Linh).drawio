@@ -352,7 +352,7 @@
         <mxCell id="I497IicjByKkO3bNRk0R-75" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="9: SpendGold(buildCost)" vertex="1">
           <mxGeometry height="18" width="161" x="1330" y="743" as="geometry" />
         </mxCell>
-        <mxCell id="I497IicjByKkO3bNRk0R-76" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="9.1: HasEnoughGold(cost)  (R02: không cho số dư âm)" vertex="1">
+        <mxCell id="I497IicjByKkO3bNRk0R-76" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="9.1: HasEnoughGold(cost)  (BR02: không cho số dư âm)" vertex="1">
           <mxGeometry height="22" width="340" x="1866" y="802" as="geometry" />
         </mxCell>
         <mxCell id="I497IicjByKkO3bNRk0R-77" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="9.2: currentGold -= cost; «event» OnGoldChanged → WalletUI" vertex="1">
