@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using TowerDefense.Contracts;
 
-namespace TowerDefense.Domain
+namespace TowerDefense.Domain.Defense
 {
     // Lớp con 2: Đạn pháo gây sát thương lan (AoE) lên toàn bộ quái trong bán kính nổ.
     public class CannonProjectile : Projectile
