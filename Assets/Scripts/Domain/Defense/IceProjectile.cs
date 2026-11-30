@@ -1,7 +1,7 @@
 using UnityEngine;
 using TowerDefense.Contracts;
 
-namespace TowerDefense.Domain
+namespace TowerDefense.Domain.Defense
 {
     // Lớp con 3: Đạn băng gây sát thương (nếu có) và áp hiệu ứng làm chậm qua giao diện ISlowable.
     public class IceProjectile : Projectile

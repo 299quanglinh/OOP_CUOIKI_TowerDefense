@@ -1,7 +1,6 @@
 using UnityEngine;
 using TowerDefense.Contracts;
 using TowerDefense.Core;
-using TowerDefense.Domain;
 
 namespace TowerDefense.Domain.Defense
 {
