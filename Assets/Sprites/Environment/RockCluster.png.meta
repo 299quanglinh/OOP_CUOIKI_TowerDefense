@@ -1,0 +1,1458 @@
+fileFormatVersion: 2
+guid: 3a727e67ccf461c47b8060c137890c10
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5708448227736153573
+    second: RockCluster_0
+  - first:
+      213: 6947509804945158294
+    second: RockCluster_1
+  - first:
+      213: 7872869179027417730
+    second: RockCluster_2
+  - first:
+      213: -8373125237848855277
+    second: RockCluster_3
+  - first:
+      213: 769243729233872354
+    second: RockCluster_4
+  - first:
+      213: 7711230067138919601
+    second: RockCluster_5
+  - first:
+      213: -4472865823534143879
+    second: RockCluster_6
+  - first:
+      213: 6894041356176184247
+    second: RockCluster_7
+  - first:
+      213: 6467496028659604717
+    second: RockCluster_8
+  - first:
+      213: -4808700658375116793
+    second: RockCluster_9
+  - first:
+      213: 5494338104145604171
+    second: RockCluster_10
+  - first:
+      213: -2503190184024846733
+    second: RockCluster_11
+  - first:
+      213: 4535762974719817937
+    second: RockCluster_12
+  - first:
+      213: 1498671223129621536
+    second: RockCluster_13
+  - first:
+      213: -1169131309678190959
+    second: RockCluster_14
+  - first:
+      213: -2063330570404329808
+    second: RockCluster_15
+  - first:
+      213: 8761426565381895962
+    second: RockCluster_16
+  - first:
+      213: -412271294511862454
+    second: RockCluster_17
+  - first:
+      213: -8472147623211803598
+    second: RockCluster_18
+  - first:
+      213: 5804892444602955231
+    second: RockCluster_19
+  - first:
+      213: 4428523556338908753
+    second: RockCluster_20
+  - first:
+      213: 4931835714867040292
+    second: RockCluster_21
+  - first:
+      213: 7243546030790642861
+    second: RockCluster_22
+  - first:
+      213: -8073967264676828095
+    second: RockCluster_23
+  - first:
+      213: 799346351099930169
+    second: RockCluster_24
+  - first:
+      213: 8305712519588857144
+    second: RockCluster_25
+  - first:
+      213: 8367065170209610469
+    second: RockCluster_26
+  - first:
+      213: -504857133607046431
+    second: RockCluster_27
+  - first:
+      213: -405429893194379694
+    second: RockCluster_28
+  - first:
+      213: -515038707740461747
+    second: RockCluster_29
+  - first:
+      213: -4401209928998097170
+    second: RockCluster_30
+  - first:
+      213: -8614535792630823504
+    second: RockCluster_31
+  - first:
+      213: 6620425028298140275
+    second: RockCluster_32
+  - first:
+      213: -9144167835267599152
+    second: RockCluster_33
+  - first:
+      213: -6792724327227693481
+    second: RockCluster_34
+  - first:
+      213: 8302730833776457197
+    second: RockCluster_35
+  - first:
+      213: 2653016733960837063
+    second: RockCluster_36
+  - first:
+      213: -4025672039171904022
+    second: RockCluster_37
+  - first:
+      213: -951758135105584434
+    second: RockCluster_38
+  - first:
+      213: 8536699015281944679
+    second: RockCluster_39
+  - first:
+      213: -698812019073262415
+    second: RockCluster_40
+  - first:
+      213: -7981092603039865666
+    second: RockCluster_41
+  - first:
+      213: -1117826482237879307
+    second: RockCluster_42
+  - first:
+      213: -3836800006225427307
+    second: RockCluster_43
+  - first:
+      213: -2092971232620242221
+    second: RockCluster_44
+  - first:
+      213: 3233230673298482459
+    second: RockCluster_45
+  - first:
+      213: 8105312382363149117
+    second: RockCluster_46
+  - first:
+      213: 525200127493496436
+    second: RockCluster_47
+  - first:
+      213: -396169552200610411
+    second: RockCluster_48
+  - first:
+      213: 9136186941368047896
+    second: RockCluster_49
+  - first:
+      213: 6221333343951086190
+    second: RockCluster_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.121212125}
+  spritePixelsToUnits: 611.3333
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RockCluster_0
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 1096
+        width: 284
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5edebe02b6b783f40800000000000000
+      internalID: 5708448227736153573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_1
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 1207
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690bc4dab538a6060800000000000000
+      internalID: 6947509804945158294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_2
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 1213
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28aec0b5ecc024d60800000000000000
+      internalID: 7872869179027417730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_3
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 1222
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d292a75feaccb80800000000000000
+      internalID: -8373125237848855277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_4
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 1195
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e58eaa9817ecaa00800000000000000
+      internalID: 769243729233872354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_5
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 1219
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc7025e3eac30b60800000000000000
+      internalID: 7711230067138919601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_6
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1142
+        width: 187
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97623445b303de1c0800000000000000
+      internalID: -4472865823534143879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_7
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1134
+        width: 48
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3dbb5561e8caf50800000000000000
+      internalID: 6894041356176184247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_8
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 1124
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec518e2f5921c950800000000000000
+      internalID: 6467496028659604717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_9
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 1156
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7083d529a30144db0800000000000000
+      internalID: -4808700658375116793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_10
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 1164
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4eed7d356fcf3c40800000000000000
+      internalID: 5494338104145604171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_11
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1092
+        width: 70
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e44f34ac1e24dd0800000000000000
+      internalID: -2503190184024846733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_12
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 1084
+        width: 18
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d83b8dd46442fe30800000000000000
+      internalID: 4535762974719817937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_13
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1099
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 024cdb189895cc410800000000000000
+      internalID: 1498671223129621536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_14
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 1108
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e18d6a44966cfe0800000000000000
+      internalID: -1169131309678190959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_15
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 0
+        width: 1185
+        height: 1087
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b688d837c39d53e0800000000000000
+      internalID: -2063330570404329808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_16
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1062
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a17324b8a07d69970800000000000000
+      internalID: 8761426565381895962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_17
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 1075
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4da7832171574af0800000000000000
+      internalID: -412271294511862454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_18
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 996
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c5ac1cf92ec6a80800000000000000
+      internalID: -8472147623211803598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 562
+        width: 5
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd578e73cee1f8050800000000000000
+      internalID: 5804892444602955231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_20
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 196
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15eb70f06b6457d30800000000000000
+      internalID: 4428523556338908753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_21
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 182
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4201c33e376617440800000000000000
+      internalID: 4931835714867040292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_22
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 81
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac877facbe368460800000000000000
+      internalID: 7243546030790642861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_23
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 99
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c2eccec8183ff80800000000000000
+      internalID: -8073967264676828095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_24
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 91
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936e0dd6549d71b00800000000000000
+      internalID: 799346351099930169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_25
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 103
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835cb90f781d34370800000000000000
+      internalID: 8305712519588857144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_26
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 103
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea13e21179cd1470800000000000000
+      internalID: 8367065170209610469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 65
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2b701ac136ef8f0800000000000000
+      internalID: -504857133607046431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_28
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 87
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e03d209af9f5af0800000000000000
+      internalID: -405429893194379694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_29
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 69
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d45bd8b26073ad8f0800000000000000
+      internalID: -515038707740461747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_30
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 81
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee652063e2cbe2c0800000000000000
+      internalID: -4401209928998097170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_31
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 79
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b50a5f9655037880800000000000000
+      internalID: -8614535792630823504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_32
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 81
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ae0d99c7970eb50800000000000000
+      internalID: 6620425028298140275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_33
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 75
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4725c3dc3691180800000000000000
+      internalID: -9144167835267599152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_34
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 91
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756607ab6356bb1a0800000000000000
+      internalID: -6792724327227693481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_35
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 81
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5bdec14b9393370800000000000000
+      internalID: 8302730833776457197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_36
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 69
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c717eac9a861d420800000000000000
+      internalID: 2653016733960837063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_37
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 59
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aedafeafb90f128c0800000000000000
+      internalID: -4025672039171904022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_38
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 55
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec281fcc40daac2f0800000000000000
+      internalID: -951758135105584434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_39
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 47
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768ae486682787670800000000000000
+      internalID: 8536699015281944679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_40
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 39
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc5d5ecb225d46f0800000000000000
+      internalID: -698812019073262415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_41
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 39
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb4af4c20967d3190800000000000000
+      internalID: -7981092603039865666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_42
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 31
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fbcfa5acbeac70f0800000000000000
+      internalID: -1117826482237879307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_43
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 7
+        width: 36
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59487baf8b2f0cac0800000000000000
+      internalID: -3836800006225427307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_44
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 22
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da1f82c0c544f2e0800000000000000
+      internalID: -2092971232620242221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_45
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 9
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b156adeba2ebedc20800000000000000
+      internalID: 3233230673298482459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_46
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 15
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d33a4500baadb7070800000000000000
+      internalID: 8105312382363149117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_47
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 15
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e5d3bbbb2e94700800000000000000
+      internalID: 525200127493496436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_48
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 0
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59dc14a24e5808af0800000000000000
+      internalID: -396169552200610411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_49
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 0
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8191ec91e914ace70800000000000000
+      internalID: 9136186941368047896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockCluster_50
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 7
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e626f7bd6bd965650800000000000000
+      internalID: 6221333343951086190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RockCluster_0: 5708448227736153573
+      RockCluster_1: 6947509804945158294
+      RockCluster_10: 5494338104145604171
+      RockCluster_11: -2503190184024846733
+      RockCluster_12: 4535762974719817937
+      RockCluster_13: 1498671223129621536
+      RockCluster_14: -1169131309678190959
+      RockCluster_15: -2063330570404329808
+      RockCluster_16: 8761426565381895962
+      RockCluster_17: -412271294511862454
+      RockCluster_18: -8472147623211803598
+      RockCluster_19: 5804892444602955231
+      RockCluster_2: 7872869179027417730
+      RockCluster_20: 4428523556338908753
+      RockCluster_21: 4931835714867040292
+      RockCluster_22: 7243546030790642861
+      RockCluster_23: -8073967264676828095
+      RockCluster_24: 799346351099930169
+      RockCluster_25: 8305712519588857144
+      RockCluster_26: 8367065170209610469
+      RockCluster_27: -504857133607046431
+      RockCluster_28: -405429893194379694
+      RockCluster_29: -515038707740461747
+      RockCluster_3: -8373125237848855277
+      RockCluster_30: -4401209928998097170
+      RockCluster_31: -8614535792630823504
+      RockCluster_32: 6620425028298140275
+      RockCluster_33: -9144167835267599152
+      RockCluster_34: -6792724327227693481
+      RockCluster_35: 8302730833776457197
+      RockCluster_36: 2653016733960837063
+      RockCluster_37: -4025672039171904022
+      RockCluster_38: -951758135105584434
+      RockCluster_39: 8536699015281944679
+      RockCluster_4: 769243729233872354
+      RockCluster_40: -698812019073262415
+      RockCluster_41: -7981092603039865666
+      RockCluster_42: -1117826482237879307
+      RockCluster_43: -3836800006225427307
+      RockCluster_44: -2092971232620242221
+      RockCluster_45: 3233230673298482459
+      RockCluster_46: 8105312382363149117
+      RockCluster_47: 525200127493496436
+      RockCluster_48: -396169552200610411
+      RockCluster_49: 9136186941368047896
+      RockCluster_5: 7711230067138919601
+      RockCluster_50: 6221333343951086190
+      RockCluster_6: -4472865823534143879
+      RockCluster_7: 6894041356176184247
+      RockCluster_8: 6467496028659604717
+      RockCluster_9: -4808700658375116793
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
