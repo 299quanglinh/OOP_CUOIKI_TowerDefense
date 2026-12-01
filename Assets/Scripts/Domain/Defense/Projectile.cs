@@ -1,7 +1,7 @@
 using UnityEngine;
 using TowerDefense.Contracts;
 
-namespace TowerDefense.Domain
+namespace TowerDefense.Domain.Defense
 {
     // Lớp trừu tượng: Định nghĩa khung hành vi chung cho mọi loại đạn.
     public abstract class Projectile : MonoBehaviour

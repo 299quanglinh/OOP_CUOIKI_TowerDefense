@@ -9,6 +9,7 @@ namespace TowerDefense.Presentation
         [SerializeField] private EnemySpawner spawner;
         [SerializeField] private TMP_Text waveText;
         [SerializeField] private TMP_Text countdownText;
+        [SerializeField] private HudPulse countdownFrame;
 
         private void Start()
         {
@@ -44,13 +45,19 @@ namespace TowerDefense.Presentation
         private void HandleCountdownTick(int secondsLeft)
         {
             if (countdownText == null) return;
-            countdownText.gameObject.SetActive(true);
+            if (countdownFrame != null)
+            {
+                if (countdownFrame.gameObject.activeSelf) countdownFrame.Pulse();
+                else countdownFrame.gameObject.SetActive(true);
+            }
+            else countdownText.gameObject.SetActive(true);
             countdownText.text = $"Đợt tiếp theo trong: {secondsLeft}s";
         }
 
         private void HandleCountdownFinished()
         {
-            if (countdownText != null) countdownText.gameObject.SetActive(false);
+            if (countdownFrame != null) countdownFrame.gameObject.SetActive(false);
+            else if (countdownText != null) countdownText.gameObject.SetActive(false);
         }
     }
 }

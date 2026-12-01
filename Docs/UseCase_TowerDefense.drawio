@@ -1,0 +1,94 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Use Case Diagram" id="uc">
+    <mxGraphModel dx="1588" dy="1383" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontStyle=1;fontSize=16;align=center;" value="Biểu đồ Use Case tổng thể — Game Tower Defense 2D" vertex="1">
+          <mxGeometry height="30" width="680" x="250" y="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="sys" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fillColor=none;fontFamily=Helvetica;fontSize=12;" value="Hệ thống Game Tower Defense 2D" vertex="1">
+          <mxGeometry height="910" width="680" x="250" as="geometry" />
+        </mxCell>
+        <mxCell id="pkgL" parent="1" style="shape=folder;tabWidth=230;tabHeight=22;tabPosition=left;html=1;verticalAlign=top;align=left;spacingLeft=6;fillColor=none;dashed=1;fontStyle=2;fontFamily=Helvetica;fontSize=12;" value="Phân hệ Phòng thủ &amp;amp; Kinh tế (Linh)" vertex="1">
+          <mxGeometry height="410" width="600" x="290" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pkgP" parent="1" style="shape=folder;tabWidth=230;tabHeight=22;tabPosition=left;html=1;verticalAlign=top;align=left;spacingLeft=6;fillColor=none;dashed=1;fontStyle=2;fontFamily=Helvetica;fontSize=12;" value="Phân hệ Trận đấu &amp;amp; Đợt quái (Phú)" vertex="1">
+          <mxGeometry height="400" width="600" x="290" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Helvetica;fontSize=12;" value="Người chơi&lt;br&gt;(Player)" vertex="1">
+          <mxGeometry height="80" width="40" x="70" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="uc01" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Helvetica;fontSize=12;" value="UC01_L: Xây tháp cấp 1&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;(Cung / Pháo / Băng)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="240" x="320" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="uc02" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Helvetica;fontSize=12;" value="UC02_L: Nâng cấp tháp&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;(tối đa cấp 4)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="240" x="320" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="uc03" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Helvetica;fontSize=12;" value="UC03_L: Bán tháp hoàn tiền" vertex="1">
+          <mxGeometry height="60" width="240" x="320" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="uc04" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Helvetica;fontSize=12;" value="UC04_L: Chọn ô đất &amp;amp;&lt;br&gt;xem thông tin tháp" vertex="1">
+          <mxGeometry height="70" width="250" x="620" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="MQHuB_fTLDlhcXiZ_r38-1" edge="1" parent="1" source="uc05" target="actor" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc05" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Helvetica;fontSize=12;" value="UC05_P: Khởi tạo trận đấu" vertex="1">
+          <mxGeometry height="60" width="260" x="380" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="uc06" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Helvetica;fontSize=12;" value="UC06_P: Kích hoạt đợt quái (Wave)&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;(đếm ngược 5s, tự động 20 wave)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="260" x="380" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="uc07" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Helvetica;fontSize=12;" value="UC07_P: Tạm dừng / Tiếp tục" vertex="1">
+          <mxGeometry height="60" width="260" x="380" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="uc08" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Helvetica;fontSize=12;" value="UC08_P: Chơi lại trận đấu" vertex="1">
+          <mxGeometry height="60" width="260" x="380" y="805" as="geometry" />
+        </mxCell>
+        <mxCell id="a01" edge="1" parent="1" source="actor" style="endArrow=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="uc01">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a02" edge="1" parent="1" source="actor" style="endArrow=none;html=1;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="uc02">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a03" edge="1" parent="1" source="actor" style="endArrow=none;html=1;" target="uc03">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a04" edge="1" parent="1" source="actor" style="endArrow=none;html=1;entryX=0;entryY=0.5;" target="uc04">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a07" edge="1" parent="1" source="actor" style="endArrow=none;html=1;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="uc07">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a08" edge="1" parent="1" source="actor" style="endArrow=none;html=1;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="uc08">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i0104" edge="1" parent="1" source="uc01" style="endArrow=open;endFill=0;dashed=1;html=1;endSize=10;fontSize=11;exitX=1;exitY=0.5;entryX=0.5;entryY=0;labelBackgroundColor=#FFFFFF;" target="uc04" value="«include»">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="745" y="115" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i0204" edge="1" parent="1" source="uc02" style="endArrow=open;endFill=0;dashed=1;html=1;endSize=10;fontSize=11;exitX=1;exitY=0.5;entryX=0.3;entryY=0.05;labelBackgroundColor=#FFFFFF;" target="uc04" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i0304" edge="1" parent="1" source="uc03" style="endArrow=open;endFill=0;dashed=1;html=1;endSize=10;fontSize=11;exitX=1;exitY=0.5;entryX=0.1;entryY=0.25;labelBackgroundColor=#FFFFFF;" target="uc04" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i0506" edge="1" parent="1" source="uc05" style="endArrow=open;endFill=0;dashed=1;html=1;endSize=10;fontSize=11;exitX=0.5;exitY=1;entryX=0.5;entryY=0;labelBackgroundColor=#FFFFFF;" target="uc06" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i0805" edge="1" parent="1" source="uc08" style="endArrow=open;endFill=0;dashed=1;html=1;endSize=10;fontSize=11;exitX=1;exitY=0.5;entryX=1;entryY=0.5;labelBackgroundColor=#FFFFFF;" target="uc05" value="«include»">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="835" />
+              <mxPoint x="720" y="555" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

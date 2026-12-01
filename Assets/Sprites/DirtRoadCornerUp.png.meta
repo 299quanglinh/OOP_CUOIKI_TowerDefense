@@ -1,0 +1,678 @@
+fileFormatVersion: 2
+guid: 4ea249e5a40885043a6689b597a819c0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7634046240890269063
+    second: DirtRoadCornerUp_0
+  - first:
+      213: 8855803006612953035
+    second: DirtRoadCornerUp_1
+  - first:
+      213: -4768697687489873572
+    second: DirtRoadCornerUp_2
+  - first:
+      213: 6499729357806325622
+    second: DirtRoadCornerUp_3
+  - first:
+      213: 290391126670054716
+    second: DirtRoadCornerUp_4
+  - first:
+      213: -4037472477561214080
+    second: DirtRoadCornerUp_5
+  - first:
+      213: -2812657897651000379
+    second: DirtRoadCornerUp_6
+  - first:
+      213: -8019275695743000903
+    second: DirtRoadCornerUp_7
+  - first:
+      213: 8663388685720363121
+    second: DirtRoadCornerUp_8
+  - first:
+      213: -2817064530521092228
+    second: DirtRoadCornerUp_9
+  - first:
+      213: 1292689200642745688
+    second: DirtRoadCornerUp_10
+  - first:
+      213: 2776529711301116611
+    second: DirtRoadCornerUp_11
+  - first:
+      213: -3413603481344699065
+    second: DirtRoadCornerUp_12
+  - first:
+      213: 455358662247876814
+    second: DirtRoadCornerUp_13
+  - first:
+      213: -5182669904999049678
+    second: DirtRoadCornerUp_14
+  - first:
+      213: 7011735170545910350
+    second: DirtRoadCornerUp_15
+  - first:
+      213: -704060437576226731
+    second: DirtRoadCornerUp_16
+  - first:
+      213: 3779423397788070948
+    second: DirtRoadCornerUp_17
+  - first:
+      213: -3189849813053460257
+    second: DirtRoadCornerUp_18
+  - first:
+      213: 959618531077918992
+    second: DirtRoadCornerUp_19
+  - first:
+      213: -5436958766875403913
+    second: DirtRoadCornerUp_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 240
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DirtRoadCornerUp_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 23
+        width: 1217
+        height: 1231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78dab23fb9491f960800000000000000
+      internalID: 7634046240890269063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DirtRoadCornerUp_1
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 885
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7500a1ae126ea70800000000000000
+      internalID: 8855803006612953035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DirtRoadCornerUp_2
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 787
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5970f708be22ddb0800000000000000
+      internalID: -4768697687489873572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DirtRoadCornerUp_3
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 734
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f4934f96da33a50800000000000000
+      internalID: 6499729357806325622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DirtRoadCornerUp_4
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 371
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35181fe03da70400800000000000000
+      internalID: 290391126670054716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DirtRoadCornerUp_5
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 359
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b2c805c2408f7c0800000000000000
+      internalID: -4037472477561214080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DirtRoadCornerUp_6
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 371
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cba0df4b8e67f8d0800000000000000
+      internalID: -2812657897651000379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DirtRoadCornerUp_7
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 337
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be905f1e3fc5b090800000000000000
+      internalID: -8019275695743000903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DirtRoadCornerUp_8
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 294
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170208beb1a8a3870800000000000000
+      internalID: 8663388685720363121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DirtRoadCornerUp_9
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 290
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f00f42cb6c7e8d0800000000000000
+      internalID: -2817064530521092228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DirtRoadCornerUp_10
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 280
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8556b41aafd80f110800000000000000
+      internalID: 1292689200642745688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DirtRoadCornerUp_11
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 242
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2cb6ecf07388620800000000000000
+      internalID: 2776529711301116611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DirtRoadCornerUp_12
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 250
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 745996248b170a0d0800000000000000
+      internalID: -3413603481344699065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DirtRoadCornerUp_13
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 250
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec88eac6a42c15600800000000000000
+      internalID: 455358662247876814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DirtRoadCornerUp_14
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 224
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2369c6c2e257318b0800000000000000
+      internalID: -5182669904999049678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DirtRoadCornerUp_15
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 232
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e428083ecffae4160800000000000000
+      internalID: 7011735170545910350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DirtRoadCornerUp_16
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 232
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558ecd523ccaa36f0800000000000000
+      internalID: -704060437576226731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DirtRoadCornerUp_17
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 232
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42435f85e85337430800000000000000
+      internalID: 3779423397788070948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DirtRoadCornerUp_18
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 152
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd03a1ede706bb3d0800000000000000
+      internalID: -3189849813053460257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DirtRoadCornerUp_19
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 103
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01118c048ff315d00800000000000000
+      internalID: 959618531077918992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DirtRoadCornerUp_20
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 71
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77912f9ceca0c84b0800000000000000
+      internalID: -5436958766875403913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DirtRoadCornerUp_0: 7634046240890269063
+      DirtRoadCornerUp_1: 8855803006612953035
+      DirtRoadCornerUp_10: 1292689200642745688
+      DirtRoadCornerUp_11: 2776529711301116611
+      DirtRoadCornerUp_12: -3413603481344699065
+      DirtRoadCornerUp_13: 455358662247876814
+      DirtRoadCornerUp_14: -5182669904999049678
+      DirtRoadCornerUp_15: 7011735170545910350
+      DirtRoadCornerUp_16: -704060437576226731
+      DirtRoadCornerUp_17: 3779423397788070948
+      DirtRoadCornerUp_18: -3189849813053460257
+      DirtRoadCornerUp_19: 959618531077918992
+      DirtRoadCornerUp_2: -4768697687489873572
+      DirtRoadCornerUp_20: -5436958766875403913
+      DirtRoadCornerUp_3: 6499729357806325622
+      DirtRoadCornerUp_4: 290391126670054716
+      DirtRoadCornerUp_5: -4037472477561214080
+      DirtRoadCornerUp_6: -2812657897651000379
+      DirtRoadCornerUp_7: -8019275695743000903
+      DirtRoadCornerUp_8: 8663388685720363121
+      DirtRoadCornerUp_9: -2817064530521092228
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
