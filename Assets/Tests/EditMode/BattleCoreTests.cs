@@ -12,7 +12,7 @@ using Object = UnityEngine.Object;
 
 namespace TowerDefense.Tests.EditMode
 {
-    // Bộ kiểm thử đơn vị phân hệ Trận đấu (Phú phụ trách — UT_09 đến UT_15, UT_18 đến UT_20).
+    // Bộ kiểm thử đơn vị phân hệ Trận đấu (Phú phụ trách — UT_P01 đến UT_P18).
     public class BattleCoreTests
     {
         // GameObject tạo trong từng ca kiểm thử, hủy ở TearDown để Scene Editor luôn sạch.
@@ -31,6 +31,8 @@ namespace TowerDefense.Tests.EditMode
             }
             createdObjects.Clear();
             CombatRegistry.ClearAll();
+            Time.timeScale = 1f; // GameManager đổi timeScale (chờ = 0, chơi = 1): trả lại mặc định
+            AutoStartFlag.SetValue(null, false);
         }
 
         // Tạo EnemySpawner trống. Ở EditMode, AddComponent không gọi Awake() nên không đọc waves.json.
@@ -61,9 +63,9 @@ namespace TowerDefense.Tests.EditMode
             return baseHealth;
         }
 
-        // UT_09: Công thức sinh Wave dự phòng khớp bảng dữ liệu 20 Wave (Wave 1: 5 con/100 HP; Wave 20: 24 con/955 HP).
+        // UT_P01: Công thức sinh Wave dự phòng khớp bảng dữ liệu 20 Wave (Wave 1: 5 con/100 HP; Wave 20: 24 con/955 HP).
         [Test]
-        public void UT09_WaveConfig_CreateScaled_MatchesWave1AndWave20()
+        public void UT_P01_WaveConfig_CreateScaled_MatchesWave1AndWave20()
         {
             WaveConfig w1 = WaveConfig.CreateScaled(1);
             WaveConfig w20 = WaveConfig.CreateScaled(20);
@@ -74,9 +76,9 @@ namespace TowerDefense.Tests.EditMode
             Assert.AreEqual(955, w20.EnemyHealth);
         }
 
-        // UT_10: Observer thống kê đếm đúng số quái diệt, cộng vàng và bỏ qua vàng âm.
+        // UT_P02: Observer thống kê đếm đúng số quái diệt, cộng vàng và bỏ qua vàng âm.
         [Test]
-        public void UT10_BattleStatisticsObserver_AccumulatesCorrectly()
+        public void UT_P02_BattleStatisticsObserver_AccumulatesCorrectly()
         {
             var stats = new BattleStatisticsObserver();
 
@@ -90,9 +92,9 @@ namespace TowerDefense.Tests.EditMode
             Assert.AreEqual(50, stats.TotalGoldEarned);
         }
 
-        // UT_11: CombatRegistry gỡ quái đã chết khỏi danh sách sống và phát OnEnemyKilled đúng số vàng.
+        // UT_P03: CombatRegistry gỡ quái đã chết khỏi danh sách sống và phát OnEnemyKilled đúng số vàng.
         [Test]
-        public void UT11_CombatRegistry_NotifiesKilledAndRemovesEnemy()
+        public void UT_P03_CombatRegistry_NotifiesKilledAndRemovesEnemy()
         {
             var enemy = new MockEnemy(100, Vector3.zero);
             int receivedGold = 0;
@@ -114,9 +116,9 @@ namespace TowerDefense.Tests.EditMode
             Assert.AreEqual(25, receivedGold);
         }
 
-        // UT_12: ClearAll() xóa sạch danh sách tĩnh khi Restart.
+        // UT_P04: ClearAll() xóa sạch danh sách tĩnh khi Restart.
         [Test]
-        public void UT12_CombatRegistry_ClearAll_ResetsRegistry()
+        public void UT_P04_CombatRegistry_ClearAll_ResetsRegistry()
         {
             CombatRegistry.RegisterEnemy(new MockEnemy(100, Vector3.zero));
             CombatRegistry.RegisterEnemy(new MockEnemy(150, Vector3.one));
@@ -128,9 +130,9 @@ namespace TowerDefense.Tests.EditMode
             Assert.IsFalse(CombatRegistry.IsInputLocked);
         }
 
-        // UT_13: Thiếu Enemy Prefab thì StartNextWave() báo lỗi và KHÔNG chạy Wave (tránh trận "tự thắng" khi không có quái).
+        // UT_P05: Thiếu Enemy Prefab thì StartNextWave() báo lỗi và KHÔNG chạy Wave (tránh trận "tự thắng" khi không có quái).
         [Test]
-        public void UT13_EnemySpawner_StartNextWave_RejectsMissingEnemyPrefab()
+        public void UT_P05_EnemySpawner_StartNextWave_RejectsMissingEnemyPrefab()
         {
             EnemySpawner spawner = CreateSpawner();
 
@@ -141,9 +143,9 @@ namespace TowerDefense.Tests.EditMode
             Assert.IsFalse(GetSpawnerFlag(spawner, "isWaveRunning"));
         }
 
-        // UT_14: Đã gán Enemy Prefab thì vượt qua bước kiểm tra Prefab và đi tới bước kiểm tra Waypoints rỗng.
+        // UT_P06: Đã gán Enemy Prefab thì vượt qua bước kiểm tra Prefab và đi tới bước kiểm tra Waypoints rỗng.
         [Test]
-        public void UT14_EnemySpawner_StartNextWave_ChecksWaypointsAfterPrefab()
+        public void UT_P06_EnemySpawner_StartNextWave_ChecksWaypointsAfterPrefab()
         {
             EnemySpawner spawner = CreateSpawner();
             var enemyGo = new GameObject("TestEnemy");
@@ -157,9 +159,9 @@ namespace TowerDefense.Tests.EditMode
             Assert.IsFalse(GetSpawnerFlag(spawner, "isWaveRunning"));
         }
 
-        // UT_15: StopWaves() hạ cờ isWaveRunning/isSpawning (dùng khi thua để Wave không tự chuyển đợt) và gọi lặp lại vẫn an toàn.
+        // UT_P07: StopWaves() hạ cờ isWaveRunning/isSpawning (dùng khi thua để Wave không tự chuyển đợt) và gọi lặp lại vẫn an toàn.
         [Test]
-        public void UT15_EnemySpawner_StopWaves_ResetsRunningFlags()
+        public void UT_P07_EnemySpawner_StopWaves_ResetsRunningFlags()
         {
             EnemySpawner spawner = CreateSpawner();
             SpawnerField("isWaveRunning").SetValue(spawner, true);
@@ -172,9 +174,9 @@ namespace TowerDefense.Tests.EditMode
             Assert.DoesNotThrow(() => spawner.StopWaves());
         }
 
-        // UT_18: BaseHealth.TakeDamage trừ máu, báo OnHealthChanged (hiện tại, tối đa) và bỏ qua sát thương ≤ 0.
+        // UT_P08: BaseHealth.TakeDamage trừ máu, báo OnHealthChanged (hiện tại, tối đa) và bỏ qua sát thương ≤ 0.
         [Test]
-        public void UT18_BaseHealth_TakeDamage_UpdatesHealthAndIgnoresInvalidDamage()
+        public void UT_P08_BaseHealth_TakeDamage_UpdatesHealthAndIgnoresInvalidDamage()
         {
             BaseHealth baseHealth = CreateBase();
 
@@ -207,10 +209,10 @@ namespace TowerDefense.Tests.EditMode
             Assert.IsTrue(baseHealth.IsAlive);
         }
 
-        // UT_19: Máu căn cứ về 0 thì phát OnBaseDestroyed đúng một lần (căn cứ cho R13 - Thua),
+        // UT_P09: Máu căn cứ về 0 thì phát OnBaseDestroyed đúng một lần (căn cứ cho R13 - Thua),
         // máu không âm và sát thương sau đó bị bỏ qua.
         [Test]
-        public void UT19_BaseHealth_FiresBaseDestroyedOnlyOnceAtZero()
+        public void UT_P09_BaseHealth_FiresBaseDestroyedOnlyOnceAtZero()
         {
             BaseHealth baseHealth = CreateBase();
 
@@ -233,10 +235,10 @@ namespace TowerDefense.Tests.EditMode
             Assert.AreEqual(1, destroyedCount);
         }
 
-        // UT_20: EnemyHealth bị hạ thì gỡ khỏi AliveEnemies, phát OnEnemyKilled đúng số vàng đã Configure
+        // UT_P10: EnemyHealth bị hạ thì gỡ khỏi AliveEnemies, phát OnEnemyKilled đúng số vàng đã Configure
         // và chỉ phát một lần dù tiếp tục nhận sát thương.
         [Test]
-        public void UT20_EnemyHealth_Die_NotifiesRewardOnceAndUnregisters()
+        public void UT_P10_EnemyHealth_Die_NotifiesRewardOnceAndUnregisters()
         {
             var go = new GameObject("TestEnemy");
             createdObjects.Add(go);
@@ -277,6 +279,180 @@ namespace TowerDefense.Tests.EditMode
             Assert.AreEqual(0, CombatRegistry.AliveEnemies.Count);
             Assert.AreEqual(1, killCount);
             Assert.AreEqual(30, receivedGold);
+        }
+
+        // UT_P11: RequestNextWave() bị bỏ qua khi đang khóa thao tác (thua/thắng/tạm dừng) hoặc đã hết đợt.
+        [Test]
+        public void UT_P11_EnemySpawner_RequestNextWave_IgnoredWhenLockedOrCompleted()
+        {
+            EnemySpawner spawner = CreateSpawner();
+
+            CombatRegistry.IsInputLocked = true;
+            spawner.RequestNextWave();
+            Assert.IsFalse(spawner.IsWaveRunning());
+
+            CombatRegistry.IsInputLocked = false;
+            SpawnerField("allWavesCompleted").SetValue(spawner, true);
+            spawner.RequestNextWave();
+            Assert.IsFalse(spawner.IsWaveRunning());
+            Assert.IsFalse(spawner.CanCallNextWave());
+        }
+
+        // UT_P12: Bấm nút khi đợt đang đếm ngược thì chỉ bỏ qua đếm ngược (không chạy 2 đợt song song);
+        // khi quái đang được sinh ra thì không bật cờ bỏ qua.
+        [Test]
+        public void UT_P12_EnemySpawner_RequestNextWave_SkipsCountdownWhileWaveRunning()
+        {
+            EnemySpawner spawner = CreateSpawner();
+            SpawnerField("isWaveRunning").SetValue(spawner, true);
+
+            Assert.IsFalse(spawner.CanCallNextWave());
+
+            SpawnerField("isSpawning").SetValue(spawner, true);
+            spawner.RequestNextWave();
+            Assert.IsFalse(GetSpawnerFlag(spawner, "skipCountdown"));
+
+            SpawnerField("isSpawning").SetValue(spawner, false);
+            spawner.RequestNextWave();
+            Assert.IsTrue(GetSpawnerFlag(spawner, "skipCountdown"));
+        }
+
+        // UT_P13: StopWaves() báo OnCanCallWaveChanged(false) để UI khóa nút Gọi đợt khi thua.
+        [Test]
+        public void UT_P13_EnemySpawner_StopWaves_DisablesCallWaveButton()
+        {
+            EnemySpawner spawner = CreateSpawner();
+            bool? lastValue = null;
+            Action<bool> handler = canCall => lastValue = canCall;
+
+            spawner.OnCanCallWaveChanged += handler;
+            try
+            {
+                spawner.StopWaves();
+            }
+            finally
+            {
+                spawner.OnCanCallWaveChanged -= handler;
+            }
+
+            Assert.AreEqual(false, lastValue);
+        }
+
+        // ---- Trợ giúp cho GameManager ----
+        private static readonly FieldInfo AutoStartFlag =
+            typeof(GameManager).GetField("autoStartAfterReload", BindingFlags.NonPublic | BindingFlags.Static);
+
+        private static void InvokePrivate(object target, string method) =>
+            target.GetType().GetMethod(method, BindingFlags.NonPublic | BindingFlags.Instance).Invoke(target, null);
+
+        // Tạo GameManager (có thể kèm EnemySpawner) và chạy Start() để vào trạng thái chờ như khi mở Scene.
+        private GameManager CreateGameManager(EnemySpawner spawner = null)
+        {
+            var go = new GameObject("TestGameManager");
+            createdObjects.Add(go);
+            GameManager gm = go.AddComponent<GameManager>();
+            if (spawner != null)
+                typeof(GameManager).GetField("enemySpawner", BindingFlags.NonPublic | BindingFlags.Instance).SetValue(gm, spawner);
+            InvokePrivate(gm, "Start");
+            return gm;
+        }
+
+        // Spawner đủ prefab + waypoint để StartNextWave() chạy được.
+        private EnemySpawner CreateReadySpawner()
+        {
+            EnemySpawner spawner = CreateSpawner();
+            var enemyGo = new GameObject("TestEnemyPrefab");
+            createdObjects.Add(enemyGo);
+            SpawnerField("enemyPrefab").SetValue(spawner, enemyGo.AddComponent<EnemyMovement>());
+            SpawnerField("waypoints").SetValue(spawner, new[] { enemyGo.transform });
+            return spawner;
+        }
+
+        // UT_P14: Mới vào Scene thì ở trạng thái chờ: chưa bắt đầu, khóa thao tác, timeScale = 0.
+        [Test]
+        public void UT_P14_GameManager_Start_EntersWaitingState()
+        {
+            GameManager gm = CreateGameManager(CreateReadySpawner());
+
+            Assert.IsFalse(gm.HasStarted);
+            Assert.IsTrue(CombatRegistry.IsInputLocked);
+            Assert.AreEqual(0f, Time.timeScale);
+        }
+
+        // UT_P15: StartGameSession() vào trận, chạy đợt 1, phát OnGameStarted đúng một lần; gọi lại bị chặn.
+        [Test]
+        public void UT_P15_GameManager_StartGameSession_StartsOnceAndFiresEvent()
+        {
+            EnemySpawner spawner = CreateReadySpawner();
+            GameManager gm = CreateGameManager(spawner);
+            int startedCount = 0;
+            Action handler = () => startedCount++;
+
+            gm.OnGameStarted += handler;
+            try
+            {
+                gm.StartGameSession();
+                gm.StartGameSession(); // Bấm trùng
+            }
+            finally
+            {
+                gm.OnGameStarted -= handler;
+                spawner.StopWaves();
+            }
+
+            Assert.IsTrue(gm.HasStarted);
+            Assert.AreEqual(1, startedCount);
+            Assert.IsFalse(CombatRegistry.IsInputLocked);
+            Assert.AreEqual(1f, Time.timeScale);
+        }
+
+        // UT_P16: Đợt 1 không chạy được (thiếu prefab) thì quay lại màn hình chờ, không phát OnGameStarted.
+        [Test]
+        public void UT_P16_GameManager_StartGameSession_RollsBackWhenWaveCannotStart()
+        {
+            GameManager gm = CreateGameManager(CreateSpawner());
+            int startedCount = 0;
+            Action handler = () => startedCount++;
+            LogAssert.Expect(LogType.Error, "[EnemySpawner] Chưa gán Enemy Prefab, hủy kích hoạt Wave!");
+
+            gm.OnGameStarted += handler;
+            try { gm.StartGameSession(); }
+            finally { gm.OnGameStarted -= handler; }
+
+            Assert.IsFalse(gm.HasStarted);
+            Assert.AreEqual(0, startedCount);
+            Assert.IsTrue(CombatRegistry.IsInputLocked);
+            Assert.AreEqual(0f, Time.timeScale);
+        }
+
+        // UT_P17: Chưa bắt đầu trận thì TogglePause() bị bỏ qua.
+        [Test]
+        public void UT_P17_GameManager_TogglePause_IgnoredBeforeStart()
+        {
+            GameManager gm = CreateGameManager(CreateReadySpawner());
+            int pauseEvents = 0;
+            Action<bool> handler = _ => pauseEvents++;
+
+            gm.OnPauseChanged += handler;
+            try { gm.TogglePause(); }
+            finally { gm.OnPauseChanged -= handler; }
+
+            Assert.IsFalse(gm.IsPaused());
+            Assert.AreEqual(0, pauseEvents);
+        }
+
+        // UT_P18: Cờ autoStartAfterReload (do Chơi lại bật) làm Scene mới tự vào trận và bị xóa ngay sau khi đọc.
+        [Test]
+        public void UT_P18_GameManager_AutoStartAfterReload_StartsAndClearsFlag()
+        {
+            EnemySpawner spawner = CreateReadySpawner();
+            AutoStartFlag.SetValue(null, true);
+
+            GameManager gm = CreateGameManager(spawner);
+            spawner.StopWaves();
+
+            Assert.IsTrue(gm.HasStarted);
+            Assert.IsFalse((bool)AutoStartFlag.GetValue(null));
         }
     }
 }

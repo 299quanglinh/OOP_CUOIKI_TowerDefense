@@ -16,6 +16,7 @@ namespace TowerDefense.Domain.Battle
         public event Action<int> OnCountdownTick; // Đếm ngược khi bắt đầu đợt
         public event Action OnCountdownFinished; // Kết thúc đếm ngược
         public event Action OnAllWavesCompleted; // Phát thông báo chiến thắng
+        public event Action<bool> OnCanCallWaveChanged; // true = người chơi được bấm gọi đợt tiếp
 
         [Header("Cấu hình Quái & Tuyến đường")]
         [SerializeField] private EnemyMovement enemyPrefab;
@@ -24,16 +25,21 @@ namespace TowerDefense.Domain.Battle
         [Header("Cấu hình đợt quái")]
         [SerializeField, Min(1)] private int totalWaves = 20;
         [SerializeField] private int secondsBetweenWaves = 5;
+        [Tooltip("Bật: hết đợt tự chạy đợt kế. Tắt: chờ người chơi bấm nút Gọi đợt tiếp.")]
+        [SerializeField] private bool autoStartNextWave = false;
 
         private WaveConfig[] waveConfigs;
         private int currentWave;
         private bool isSpawning;
         private bool isWaveRunning;
         private bool allWavesCompleted;
+        private bool skipCountdown;
 
         public int GetCurrentWave() => currentWave;
         public int GetTotalWaves() => totalWaves;
         public bool IsAllWavesCompleted() => allWavesCompleted;
+        public bool IsWaveRunning() => isWaveRunning;
+        public bool CanCallNextWave() => !isWaveRunning && !allWavesCompleted;
 
         private void Awake()
         {
@@ -48,6 +54,19 @@ namespace TowerDefense.Domain.Battle
         private void OnDestroy()
         {
             if (Instance == this) Instance = null;
+        }
+
+        // Người chơi bấm nút: chưa có đợt nào chạy thì gọi đợt mới,
+        // đang đếm ngược thì bỏ qua phần đếm ngược còn lại.
+        public void RequestNextWave()
+        {
+            if (CombatRegistry.IsInputLocked || allWavesCompleted) return;
+            if (isWaveRunning)
+            {
+                if (!isSpawning) skipCountdown = true;
+                return;
+            }
+            StartNextWave();
         }
 
         // UC06_P
@@ -67,6 +86,8 @@ namespace TowerDefense.Domain.Battle
 
             // Bật cờ ngay trước StartCoroutine để đóng hoàn toàn khe hở 1 frame (chống chạy 2 Wave song song)
             isWaveRunning = true;
+            skipCountdown = false;
+            OnCanCallWaveChanged?.Invoke(false);
             StartCoroutine(WaveLifecycleRoutine());
         }
 
@@ -78,12 +99,19 @@ namespace TowerDefense.Domain.Battle
             currentWave++;
             OnWaveChanged?.Invoke(currentWave, totalWaves);
 
-            // Đếm ngược 5 giây nghỉ giữa 2 đợt
-            for (int sec = secondsBetweenWaves; sec > 0; sec--)
+            // Đếm ngược trước khi ra quái; người chơi bấm nút thì bỏ qua phần còn lại.
+            // Dùng Time.deltaTime để khi tạm dừng (timeScale = 0) đếm ngược cũng dừng theo.
+            for (int sec = secondsBetweenWaves; sec > 0 && !skipCountdown; sec--)
             {
                 OnCountdownTick?.Invoke(sec);
-                yield return new WaitForSeconds(1f);
+                float elapsed = 0f;
+                while (elapsed < 1f && !skipCountdown)
+                {
+                    elapsed += Time.deltaTime;
+                    yield return null;
+                }
             }
+            skipCountdown = false;
             OnCountdownFinished?.Invoke();
 
             // Sinh đủ toàn bộ quái theo WaveConfig
@@ -108,9 +136,14 @@ namespace TowerDefense.Domain.Battle
                 allWavesCompleted = true;
                 OnAllWavesCompleted?.Invoke();
             }
-            else
+            else if (autoStartNextWave)
             {
                 StartNextWave();
+            }
+            else
+            {
+                // Chờ người chơi bấm nút Gọi đợt tiếp
+                OnCanCallWaveChanged?.Invoke(true);
             }
         }
 
@@ -133,6 +166,8 @@ namespace TowerDefense.Domain.Battle
             StopAllCoroutines();
             isWaveRunning = false;
             isSpawning = false;
+            skipCountdown = false;
+            OnCanCallWaveChanged?.Invoke(false);
         }
     }
 }
