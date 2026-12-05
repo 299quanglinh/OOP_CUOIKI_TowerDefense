@@ -16307,7 +16307,6 @@ MonoBehaviour:
   - {fileID: 195671357}
   totalWaves: 20
   secondsBetweenWaves: 5
-  autoStartNextWave: 0
 --- !u!1 &2122781594
 GameObject:
   m_ObjectHideFlags: 0
