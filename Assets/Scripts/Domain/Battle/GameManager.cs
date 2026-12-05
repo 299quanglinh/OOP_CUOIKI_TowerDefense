@@ -13,6 +13,10 @@ namespace TowerDefense.Domain.Battle
 
         public event Action<bool, string> OnGameEnded; // true = Thắng, false = Thua
         public event Action<bool> OnPauseChanged;
+        public event Action OnGameStarted; // Phát khi chuyển từ màn hình chờ sang trận đấu
+
+        // true sau khi người chơi bấm Bắt đầu (hoặc Scene được tải lại bằng Chơi lại)
+        public bool HasStarted { get; private set; }
 
         [SerializeField] private BaseHealth baseHealth;
         [SerializeField] private EnemySpawner enemySpawner;
@@ -22,6 +26,10 @@ namespace TowerDefense.Domain.Battle
         private bool isGameOver;
         private bool isGameWon;
         private bool isPaused;
+
+        // Cờ dùng một lần: RestartGame() bật trước khi tải lại Scene để Scene mới tự vào trận.
+        // static vì phải sống qua lần tải lại Scene; xóa ngay sau khi đọc.
+        private static bool autoStartAfterReload;
 
         public bool IsGameOver() => isGameOver;
         public bool IsGameWon() => isGameWon;
@@ -35,19 +43,51 @@ namespace TowerDefense.Domain.Battle
 
         private void Start()
         {
-            StartGameSession();
+            // Đọc rồi xóa ngay cờ Chơi lại
+            bool shouldAutoStart = autoStartAfterReload;
+            autoStartAfterReload = false;
+
+            EnterWaitingState();
+            if (shouldAutoStart) StartGameSession();
         }
 
-        // Hàm điều khiển khởi tạo phiên chơi mới
-        public void StartGameSession()
+        // Màn hình chờ: hiện bảng Bắt đầu / Thoát, trận chưa chạy
+        private void EnterWaitingState()
         {
-            Time.timeScale = 1f;
+            HasStarted = false;
             isGameOver = false;
             isGameWon = false;
             isPaused = false;
-            CombatRegistry.IsInputLocked = false;
+            CombatRegistry.IsInputLocked = true;
+            Time.timeScale = 0f;
+        }
+
+        // Nút Bắt đầu (GameStateUI.OnStartClicked) gọi hàm này: vào trận và chạy đợt 1
+        public void StartGameSession()
+        {
+            if (HasStarted) return; // Chặn bắt đầu trùng
+            if (enemySpawner == null)
+            {
+                Debug.LogError("[GameManager] Chưa gán EnemySpawner, không thể bắt đầu trận!");
+                return;
+            }
+
+            HasStarted = true;
+            isGameOver = false;
+            isGameWon = false;
+            isPaused = false;
             statistics.Reset();
-            if (enemySpawner != null) enemySpawner.StartNextWave();
+            Time.timeScale = 1f;
+            CombatRegistry.IsInputLocked = false;
+
+            enemySpawner.StartNextWave();
+            if (!enemySpawner.IsWaveRunning())
+            {
+                // Spawner từ chối chạy đợt 1 (thiếu prefab/waypoint): quay lại màn hình chờ
+                EnterWaitingState();
+                return;
+            }
+            OnGameStarted?.Invoke();
         }
 
         private void OnEnable()
@@ -111,7 +151,8 @@ namespace TowerDefense.Domain.Battle
         // Tạm dừng / Tiếp tục
         public void TogglePause()
         {
-            if (isGameOver || isGameWon) return;
+            // Chỉ tạm dừng/tiếp tục khi trận đã bắt đầu và chưa kết thúc
+            if (!HasStarted || isGameOver || isGameWon) return;
             isPaused = !isPaused;
             CombatRegistry.IsInputLocked = isPaused;
             Time.timeScale = isPaused ? 0f : 1f;
@@ -125,10 +166,12 @@ namespace TowerDefense.Domain.Battle
             {
                 Time.timeScale = 1f;
                 CombatRegistry.ClearAll();
+                autoStartAfterReload = true; // Scene mới đọc cờ này trong Start() và tự vào trận
                 SceneManager.LoadScene(SceneManager.GetActiveScene().name);
             }
             catch (Exception ex)
             {
+                autoStartAfterReload = false; // Tải lại thất bại: xóa cờ để không ảnh hưởng lần sau
                 Debug.LogError($"[GameManager] Lỗi tải lại màn chơi: {ex.Message}");
             }
         }
