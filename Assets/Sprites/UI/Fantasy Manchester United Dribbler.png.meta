@@ -1,0 +1,678 @@
+fileFormatVersion: 2
+guid: 0168c517e2d4888419703d24ddff664f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8058221031044673484
+    second: Fantasy Manchester United Dribbler_0
+  - first:
+      213: 445855521582861366
+    second: Fantasy Manchester United Dribbler_1
+  - first:
+      213: 8752957930705616316
+    second: Fantasy Manchester United Dribbler_2
+  - first:
+      213: 1908789304720758850
+    second: Fantasy Manchester United Dribbler_3
+  - first:
+      213: -5164506621835164713
+    second: Fantasy Manchester United Dribbler_4
+  - first:
+      213: 7116994347120571617
+    second: Fantasy Manchester United Dribbler_5
+  - first:
+      213: -5340404519625391355
+    second: Fantasy Manchester United Dribbler_6
+  - first:
+      213: 6771336882713102559
+    second: Fantasy Manchester United Dribbler_7
+  - first:
+      213: 3289869336228228513
+    second: Fantasy Manchester United Dribbler_8
+  - first:
+      213: 4663560837329346828
+    second: Fantasy Manchester United Dribbler_9
+  - first:
+      213: -2458888293631153903
+    second: Fantasy Manchester United Dribbler_10
+  - first:
+      213: 8863467088532071299
+    second: Fantasy Manchester United Dribbler_11
+  - first:
+      213: -4971053646098469908
+    second: Fantasy Manchester United Dribbler_12
+  - first:
+      213: 5710994590459483308
+    second: Fantasy Manchester United Dribbler_13
+  - first:
+      213: 9114725692475154241
+    second: Fantasy Manchester United Dribbler_14
+  - first:
+      213: 3193250280691076820
+    second: Fantasy Manchester United Dribbler_15
+  - first:
+      213: 5556137217287444569
+    second: Fantasy Manchester United Dribbler_16
+  - first:
+      213: 8057133107244708557
+    second: Fantasy Manchester United Dribbler_17
+  - first:
+      213: -5598081390011164372
+    second: Fantasy Manchester United Dribbler_18
+  - first:
+      213: 5312282146887801805
+    second: Fantasy Manchester United Dribbler_19
+  - first:
+      213: -6400747911795308815
+    second: Fantasy Manchester United Dribbler_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1000
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fantasy Manchester United Dribbler_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1241
+        height: 1240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccfeffc555d84df60800000000000000
+      internalID: 8058221031044673484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Manchester United Dribbler_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1036
+        width: 94
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63cc7111c3fff2600800000000000000
+      internalID: 445855521582861366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Manchester United Dribbler_2
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1156
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd75a1ecd0c87970800000000000000
+      internalID: 8752957930705616316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Manchester United Dribbler_3
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1116
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24812fa62c16d7a10800000000000000
+      internalID: 1908789304720758850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Manchester United Dribbler_4
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1116
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d3cc55179cf358b0800000000000000
+      internalID: -5164506621835164713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Manchester United Dribbler_5
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 891
+        width: 194
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4b598b6a4a4c260800000000000000
+      internalID: 7116994347120571617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Manchester United Dribbler_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 966
+        width: 73
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50386d2526213e5b0800000000000000
+      internalID: -5340404519625391355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Manchester United Dribbler_7
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 931
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd88d9cc40f98fd50800000000000000
+      internalID: 6771336882713102559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Manchester United Dribbler_8
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 917
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad65571bb6f7ad20800000000000000
+      internalID: 3289869336228228513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Manchester United Dribbler_9
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 827
+        width: 66
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0160797fdb48b040800000000000000
+      internalID: 4663560837329346828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Manchester United Dribbler_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 554
+        width: 41
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 119afbbef1640edd0800000000000000
+      internalID: -2458888293631153903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Manchester United Dribbler_11
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 503
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383e15a3b5c510b70800000000000000
+      internalID: 8863467088532071299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Manchester United Dribbler_12
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 467
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebe3e0fb05430bb0800000000000000
+      internalID: -4971053646098469908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Manchester United Dribbler_13
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 461
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca4d3866257814f40800000000000000
+      internalID: 5710994590459483308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Manchester United Dribbler_14
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 445
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f9b15b9b20e7e70800000000000000
+      internalID: 9114725692475154241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Manchester United Dribbler_15
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 304
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de02833634b05c20800000000000000
+      internalID: 3193250280691076820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Manchester United Dribbler_16
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 265
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 958deb78c5d5b1d40800000000000000
+      internalID: 5556137217287444569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Manchester United Dribbler_17
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 200
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc23c5d5fdfa0df60800000000000000
+      internalID: 8057133107244708557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Manchester United Dribbler_18
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 134
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29d8acb2ae9f42b0800000000000000
+      internalID: -5598081390011164372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Manchester United Dribbler_19
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 55
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb95e7877409b940800000000000000
+      internalID: 5312282146887801805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Manchester United Dribbler_20
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 47
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f60e94dfa9fb27a0800000000000000
+      internalID: -6400747911795308815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fantasy Manchester United Dribbler_0: 8058221031044673484
+      Fantasy Manchester United Dribbler_1: 445855521582861366
+      Fantasy Manchester United Dribbler_10: -2458888293631153903
+      Fantasy Manchester United Dribbler_11: 8863467088532071299
+      Fantasy Manchester United Dribbler_12: -4971053646098469908
+      Fantasy Manchester United Dribbler_13: 5710994590459483308
+      Fantasy Manchester United Dribbler_14: 9114725692475154241
+      Fantasy Manchester United Dribbler_15: 3193250280691076820
+      Fantasy Manchester United Dribbler_16: 5556137217287444569
+      Fantasy Manchester United Dribbler_17: 8057133107244708557
+      Fantasy Manchester United Dribbler_18: -5598081390011164372
+      Fantasy Manchester United Dribbler_19: 5312282146887801805
+      Fantasy Manchester United Dribbler_2: 8752957930705616316
+      Fantasy Manchester United Dribbler_20: -6400747911795308815
+      Fantasy Manchester United Dribbler_3: 1908789304720758850
+      Fantasy Manchester United Dribbler_4: -5164506621835164713
+      Fantasy Manchester United Dribbler_5: 7116994347120571617
+      Fantasy Manchester United Dribbler_6: -5340404519625391355
+      Fantasy Manchester United Dribbler_7: 6771336882713102559
+      Fantasy Manchester United Dribbler_8: 3289869336228228513
+      Fantasy Manchester United Dribbler_9: 4663560837329346828
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
