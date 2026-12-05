@@ -11,7 +11,7 @@
           <mxGeometry height="816" width="1260" x="880" y="530" as="geometry" />
         </mxCell>
         <mxCell id="7x-7YJkymmUlcPTFhkfi-3" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=55;height=22;boundedLbl=1;verticalAlign=middle;align=center;fontStyle=1;fillColor=none;pointerEvents=0;fontFamily=Helvetica;fontSize=12;" value="alt" vertex="1">
-          <mxGeometry height="138" width="1220" x="900" y="1208" as="geometry" />
+          <mxGeometry height="188" width="1220" x="900" y="1208" as="geometry" />
         </mxCell>
         <mxCell id="7x-7YJkymmUlcPTFhkfi-4" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=55;height=22;boundedLbl=1;verticalAlign=middle;align=center;fontStyle=1;fillColor=none;pointerEvents=0;fontFamily=Helvetica;fontSize=12;" value="loop" vertex="1">
           <mxGeometry height="284" width="1220" x="900" y="836" as="geometry" />
@@ -19,43 +19,43 @@
         <mxCell id="7x-7YJkymmUlcPTFhkfi-5" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=55;height=22;boundedLbl=1;verticalAlign=middle;align=center;fontStyle=1;fillColor=none;pointerEvents=0;fontFamily=Helvetica;fontSize=12;" value="loop" vertex="1">
           <mxGeometry height="108" width="500" x="1100" y="640" as="geometry" />
         </mxCell>
-        <mxCell id="7x-7YJkymmUlcPTFhkfi-6" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=440;height=26;boundedLbl=1;verticalAlign=middle;align=left;spacingLeft=6;fontStyle=1;fillColor=none;pointerEvents=0;fontFamily=Helvetica;fontSize=12;" value="sd UC05_P / UC06_P: Khởi tạo trận &amp; kích hoạt Wave, đếm ngược (Phú)" vertex="1">
-          <mxGeometry height="1194" width="1660" x="540" y="200" as="geometry" />
+        <mxCell id="7x-7YJkymmUlcPTFhkfi-6" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=440;height=26;boundedLbl=1;verticalAlign=middle;align=left;spacingLeft=6;fontStyle=1;fillColor=none;pointerEvents=0;fontFamily=Helvetica;fontSize=12;" value="sd UC05_P / UC06_P: Khởi tạo trận &amp; bắt đầu Wave, đếm ngược (Phú)" vertex="1">
+          <mxGeometry height="1244" width="1660" x="540" y="200" as="geometry" />
         </mxCell>
         <mxCell id="7x-7YJkymmUlcPTFhkfi-7" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=default;lifeline=1;" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="680" y="295" as="sourcePoint" />
-            <mxPoint x="680" y="1374" as="targetPoint" />
+            <mxPoint x="680" y="1424" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7x-7YJkymmUlcPTFhkfi-8" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=default;lifeline=1;" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="930" y="295" as="sourcePoint" />
-            <mxPoint x="930" y="1374" as="targetPoint" />
+            <mxPoint x="930" y="1424" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7x-7YJkymmUlcPTFhkfi-9" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=default;lifeline=1;" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="1200" y="295" as="sourcePoint" />
-            <mxPoint x="1200" y="1374" as="targetPoint" />
+            <mxPoint x="1200" y="1424" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7x-7YJkymmUlcPTFhkfi-10" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=default;lifeline=1;" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="1480" y="295" as="sourcePoint" />
-            <mxPoint x="1480" y="1374" as="targetPoint" />
+            <mxPoint x="1480" y="1424" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7x-7YJkymmUlcPTFhkfi-11" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=default;lifeline=1;" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="1740" y="935" as="sourcePoint" />
-            <mxPoint x="1740" y="1374" as="targetPoint" />
+            <mxPoint x="1740" y="1424" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7x-7YJkymmUlcPTFhkfi-12" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=default;lifeline=1;" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="2000" y="935" as="sourcePoint" />
-            <mxPoint x="2000" y="1374" as="targetPoint" />
+            <mxPoint x="2000" y="1424" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7x-7YJkymmUlcPTFhkfi-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;strokeColor=default;activation=1;" value="" vertex="1">
@@ -115,11 +115,8 @@
         <mxCell id="7x-7YJkymmUlcPTFhkfi-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;strokeColor=default;activation=1;" value="" vertex="1">
           <mxGeometry height="18" width="10" x="1200" y="1252" as="geometry" />
         </mxCell>
-        <mxCell id="7x-7YJkymmUlcPTFhkfi-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;strokeColor=default;activation=1;" value="" vertex="1">
-          <mxGeometry height="18" width="10" x="1200" y="1322" as="geometry" />
-        </mxCell>
         <mxCell id="7x-7YJkymmUlcPTFhkfi-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;strokeColor=default;activation=1;" value="" vertex="1">
-          <mxGeometry height="892" width="10" x="1195" y="422" as="geometry" />
+          <mxGeometry height="942" width="10" x="1195" y="422" as="geometry" />
         </mxCell>
         <mxCell id="7x-7YJkymmUlcPTFhkfi-34" edge="1" parent="1" style="endArrow=block;endFill=1;html=1;endSize=8;" value="">
           <mxGeometry relative="1" as="geometry">
@@ -271,16 +268,6 @@
             <mxPoint x="1210" y="1258" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="7x-7YJkymmUlcPTFhkfi-53" edge="1" parent="1" style="endArrow=block;endFill=1;html=1;endSize=8;" value="">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1240" y="1308" />
-              <mxPoint x="1240" y="1328" />
-            </Array>
-            <mxPoint x="1205" y="1308" as="sourcePoint" />
-            <mxPoint x="1210" y="1328" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="7x-7YJkymmUlcPTFhkfi-54" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="900" y="1282" as="sourcePoint" />
@@ -299,16 +286,16 @@
         <mxCell id="7x-7YJkymmUlcPTFhkfi-58" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontFamily=Helvetica;fontSize=12;" value="&lt;u&gt;: WaveUI&lt;/u&gt;" vertex="1">
           <mxGeometry height="45" width="180" x="1390" y="250" as="geometry" />
         </mxCell>
-        <mxCell id="7x-7YJkymmUlcPTFhkfi-59" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="1: Start() → StartGameSession(): Time.timeScale = 1; statistics.Reset()" vertex="1">
+        <mxCell id="7x-7YJkymmUlcPTFhkfi-59" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="1: Start() → EnterWaitingState(): HasStarted = false; IsInputLocked = true; timeScale = 0 (bảng Bắt đầu / Thoát) → [bấm «Bắt đầu» hoặc autoStartAfterReload] StartGameSession(): HasStarted = true; statistics.Reset(); timeScale = 1" vertex="1">
           <mxGeometry height="22" width="380" x="726" y="338" as="geometry" />
         </mxCell>
         <mxCell id="7x-7YJkymmUlcPTFhkfi-60" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="2: IsInputLocked = false" vertex="1">
           <mxGeometry height="18" width="167" x="690" y="365" as="geometry" />
         </mxCell>
-        <mxCell id="7x-7YJkymmUlcPTFhkfi-61" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="3: StartNextWave()" vertex="1">
+        <mxCell id="7x-7YJkymmUlcPTFhkfi-61" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="3: StartNextWave()  → rồi «event» OnGameStarted (GameStateUI ẩn StartPanel)" vertex="1">
           <mxGeometry height="18" width="129" x="690" y="405" as="geometry" />
         </mxCell>
-        <mxCell id="7x-7YJkymmUlcPTFhkfi-62" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="3.1: isWaveRunning = true; StartCoroutine(WaveLifecycleRoutine())" vertex="1">
+        <mxCell id="7x-7YJkymmUlcPTFhkfi-62" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="3.1: isWaveRunning = true; «event» OnCanCallWaveChanged(false); StartCoroutine(WaveLifecycleRoutine())" vertex="1">
           <mxGeometry height="22" width="380" x="1246" y="488" as="geometry" />
         </mxCell>
         <mxCell id="7x-7YJkymmUlcPTFhkfi-63" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="4: yield return null; currentWave++" vertex="1">
@@ -320,10 +307,10 @@
         <mxCell id="7x-7YJkymmUlcPTFhkfi-65" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="6: «event» OnCountdownTick(sec) → &quot;Đợt tiếp theo trong: {sec}s&quot;" vertex="1">
           <mxGeometry height="18" width="417" x="1210" y="676" as="geometry" />
         </mxCell>
-        <mxCell id="7x-7YJkymmUlcPTFhkfi-66" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="6.1: yield return new WaitForSeconds(1f)" vertex="1">
+        <mxCell id="7x-7YJkymmUlcPTFhkfi-66" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="6.1: chờ 1s theo Time.deltaTime (dừng sớm nếu người chơi bấm → skipCountdown = true)" vertex="1">
           <mxGeometry height="22" width="270" x="1246" y="708" as="geometry" />
         </mxCell>
-        <mxCell id="7x-7YJkymmUlcPTFhkfi-67" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;fontStyle=2;" value="[sec = secondsBetweenWaves (5) → 1]" vertex="1">
+        <mxCell id="7x-7YJkymmUlcPTFhkfi-67" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;fontStyle=2;" value="[sec = secondsBetweenWaves (5) → 1 &amp;amp;&amp;amp; !skipCountdown]" vertex="1">
           <mxGeometry height="22" width="238" x="1162" y="640" as="geometry" />
         </mxCell>
         <mxCell id="7x-7YJkymmUlcPTFhkfi-68" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="7: «event» OnCountdownFinished() → ẩn countdownText" vertex="1">
@@ -371,8 +358,8 @@
         <mxCell id="7x-7YJkymmUlcPTFhkfi-82" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="17: allWavesCompleted = true; «event» OnAllWavesCompleted → GameManager (xem SD4)" vertex="1">
           <mxGeometry height="22" width="380" x="1246" y="1236" as="geometry" />
         </mxCell>
-        <mxCell id="7x-7YJkymmUlcPTFhkfi-83" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="18: StartNextWave()  → lặp lại vòng đời wave kế tiếp" vertex="1">
-          <mxGeometry height="22" width="346" x="1246" y="1306" as="geometry" />
+        <mxCell id="7x-7YJkymmUlcPTFhkfi-83" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="18: «event» OnCanCallWaveChanged(true) → bật nút «Gọi đợt tiếp»" vertex="1">
+          <mxGeometry height="22" width="380" x="1216" y="1290" as="geometry" />
         </mxCell>
         <mxCell id="7x-7YJkymmUlcPTFhkfi-84" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;fontStyle=2;" value="[currentWave ≥ totalWaves]" vertex="1">
           <mxGeometry height="22" width="180" x="962" y="1208" as="geometry" />
@@ -385,6 +372,24 @@
         </mxCell>
         <mxCell id="7x-7YJkymmUlcPTFhkfi-87" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;fontStyle=2;" value="[enemyPrefab != null &amp;amp;&amp;amp; waypoints hợp lệ &amp;amp;&amp;amp; !isWaveRunning &amp;amp;&amp;amp; !allWavesCompleted]" vertex="1">
           <mxGeometry height="22" width="532" x="922" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="sd3-new-act" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;strokeColor=default;activation=1;" value="" vertex="1">
+          <mxGeometry height="64" width="10" x="1475" y="1304" as="geometry" />
+        </mxCell>
+        <mxCell id="sd3-new-18" edge="1" parent="1" style="endArrow=open;endFill=0;dashed=1;html=1;endSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1205" y="1312" as="sourcePoint" />
+            <mxPoint x="1475" y="1312" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sd3-new-19" edge="1" parent="1" style="endArrow=block;endFill=1;html=1;endSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1475" y="1360" as="sourcePoint" />
+            <mxPoint x="1205" y="1360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sd3-new-19t" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="19: [người chơi bấm «Gọi đợt tiếp»] RequestNextWave() → StartNextWave() → lặp lại vòng đời wave kế tiếp" vertex="1">
+          <mxGeometry height="22" width="470" x="1216" y="1336" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
