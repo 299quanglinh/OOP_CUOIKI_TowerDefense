@@ -25,8 +25,6 @@ namespace TowerDefense.Domain.Battle
         [Header("Cấu hình đợt quái")]
         [SerializeField, Min(1)] private int totalWaves = 20;
         [SerializeField] private int secondsBetweenWaves = 5;
-        [Tooltip("Bật: hết đợt tự chạy đợt kế. Tắt: chờ người chơi bấm nút Gọi đợt tiếp.")]
-        [SerializeField] private bool autoStartNextWave = false;
 
         private WaveConfig[] waveConfigs;
         private int currentWave;
@@ -135,10 +133,6 @@ namespace TowerDefense.Domain.Battle
             {
                 allWavesCompleted = true;
                 OnAllWavesCompleted?.Invoke();
-            }
-            else if (autoStartNextWave)
-            {
-                StartNextWave();
             }
             else
             {
