@@ -1,0 +1,1796 @@
+fileFormatVersion: 2
+guid: 15254a0af5ec96f41beac9c25a9c5a80
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3269998432202007837
+    second: IceProjectileCartoon_0
+  - first:
+      213: -6222186944187379206
+    second: IceProjectileCartoon_1
+  - first:
+      213: 408796568857399461
+    second: IceProjectileCartoon_2
+  - first:
+      213: -1780732229888114108
+    second: IceProjectileCartoon_3
+  - first:
+      213: 2070853592607037387
+    second: IceProjectileCartoon_4
+  - first:
+      213: 9193062211105050277
+    second: IceProjectileCartoon_5
+  - first:
+      213: 1033071882156221680
+    second: IceProjectileCartoon_6
+  - first:
+      213: -8588760855604038572
+    second: IceProjectileCartoon_7
+  - first:
+      213: -7269011681433166551
+    second: IceProjectileCartoon_8
+  - first:
+      213: 8988887693165698640
+    second: IceProjectileCartoon_9
+  - first:
+      213: -7887023103140553496
+    second: IceProjectileCartoon_10
+  - first:
+      213: 1184418677595183869
+    second: IceProjectileCartoon_11
+  - first:
+      213: -1959505649488396423
+    second: IceProjectileCartoon_12
+  - first:
+      213: 4047748350929264633
+    second: IceProjectileCartoon_13
+  - first:
+      213: 6719255154190972713
+    second: IceProjectileCartoon_14
+  - first:
+      213: 7021333956879634374
+    second: IceProjectileCartoon_15
+  - first:
+      213: -1167838863265003028
+    second: IceProjectileCartoon_16
+  - first:
+      213: -7870181332613796031
+    second: IceProjectileCartoon_17
+  - first:
+      213: 5927624621302138702
+    second: IceProjectileCartoon_18
+  - first:
+      213: 7957410871805063574
+    second: IceProjectileCartoon_19
+  - first:
+      213: -2157318273907268351
+    second: IceProjectileCartoon_20
+  - first:
+      213: -818032831599194773
+    second: IceProjectileCartoon_21
+  - first:
+      213: 7606725923076875144
+    second: IceProjectileCartoon_22
+  - first:
+      213: -9016935165124952360
+    second: IceProjectileCartoon_23
+  - first:
+      213: -5956163093437162627
+    second: IceProjectileCartoon_24
+  - first:
+      213: -2239736399494885555
+    second: IceProjectileCartoon_25
+  - first:
+      213: 196236631546978675
+    second: IceProjectileCartoon_26
+  - first:
+      213: 5687202220746906489
+    second: IceProjectileCartoon_27
+  - first:
+      213: 6364604257306176173
+    second: IceProjectileCartoon_28
+  - first:
+      213: -8823189664989927872
+    second: IceProjectileCartoon_29
+  - first:
+      213: 5012278342209555640
+    second: IceProjectileCartoon_30
+  - first:
+      213: -6876685723884399181
+    second: IceProjectileCartoon_31
+  - first:
+      213: -2664911969923510690
+    second: IceProjectileCartoon_32
+  - first:
+      213: 6599469327112404097
+    second: IceProjectileCartoon_33
+  - first:
+      213: 8884614523913848442
+    second: IceProjectileCartoon_34
+  - first:
+      213: -1249101645773085604
+    second: IceProjectileCartoon_35
+  - first:
+      213: 8690766318531207093
+    second: IceProjectileCartoon_36
+  - first:
+      213: -7181159259721334285
+    second: IceProjectileCartoon_37
+  - first:
+      213: 6796468579292049456
+    second: IceProjectileCartoon_38
+  - first:
+      213: -9148015261079157301
+    second: IceProjectileCartoon_39
+  - first:
+      213: -57123600186589490
+    second: IceProjectileCartoon_40
+  - first:
+      213: -6015613207463987940
+    second: IceProjectileCartoon_41
+  - first:
+      213: -3098219798392967515
+    second: IceProjectileCartoon_42
+  - first:
+      213: -8848484934153882049
+    second: IceProjectileCartoon_43
+  - first:
+      213: 330356648634832756
+    second: IceProjectileCartoon_44
+  - first:
+      213: 5238344952532608266
+    second: IceProjectileCartoon_45
+  - first:
+      213: -130469148390480667
+    second: IceProjectileCartoon_46
+  - first:
+      213: -8430673072606607389
+    second: IceProjectileCartoon_47
+  - first:
+      213: 9045780094628596918
+    second: IceProjectileCartoon_48
+  - first:
+      213: -6355359582821832166
+    second: IceProjectileCartoon_49
+  - first:
+      213: 540570837210388249
+    second: IceProjectileCartoon_50
+  - first:
+      213: 6903333409850503639
+    second: IceProjectileCartoon_51
+  - first:
+      213: -527708695086091833
+    second: IceProjectileCartoon_52
+  - first:
+      213: 1633334766244025406
+    second: IceProjectileCartoon_53
+  - first:
+      213: 50126863696145001
+    second: IceProjectileCartoon_54
+  - first:
+      213: -2493159078039663479
+    second: IceProjectileCartoon_55
+  - first:
+      213: 1161249878861579237
+    second: IceProjectileCartoon_56
+  - first:
+      213: 5063262248784374859
+    second: IceProjectileCartoon_57
+  - first:
+      213: 2681792262225833378
+    second: IceProjectileCartoon_58
+  - first:
+      213: 367565158464112708
+    second: IceProjectileCartoon_59
+  - first:
+      213: 7814776248522502550
+    second: IceProjectileCartoon_60
+  - first:
+      213: -7206876918890888235
+    second: IceProjectileCartoon_61
+  - first:
+      213: -2520178053174520644
+    second: IceProjectileCartoon_62
+  - first:
+      213: -8662394984684789599
+    second: IceProjectileCartoon_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1024
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IceProjectileCartoon_0
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 634
+        width: 34
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ead38840c1ae92d0800000000000000
+      internalID: -3269998432202007837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_1
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 685
+        width: 65
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af153a9d0f956a9a0800000000000000
+      internalID: -6222186944187379206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_2
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 691
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0d42040565ca500800000000000000
+      internalID: 408796568857399461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_3
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 689
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4420e6db8719947e0800000000000000
+      internalID: -1780732229888114108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_4
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 697
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc71f21ee562dbc10800000000000000
+      internalID: 2070853592607037387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_5
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 677
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aecbf2cf51549f70800000000000000
+      internalID: 9193062211105050277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_6
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 694
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4ad534765365e00800000000000000
+      internalID: 1033071882156221680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_7
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 691
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454f0fcc1879ec880800000000000000
+      internalID: -8588760855604038572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_8
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 683
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92dd20c73684f1b90800000000000000
+      internalID: -7269011681433166551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_9
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 689
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e95055bb1febc70800000000000000
+      internalID: 8988887693165698640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_10
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 691
+        width: 85
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec1202664aab8290800000000000000
+      internalID: -7887023103140553496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_11
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 669
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa166f0386ef6010800000000000000
+      internalID: 1184418677595183869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_12
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 661
+        width: 58
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f7fd26eff6ec4e0800000000000000
+      internalID: -1959505649488396423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2151
+        height: 688
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ffdf45edad7c2830800000000000000
+      internalID: 4047748350929264633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_14
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 664
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927f3cc66f69f3d50800000000000000
+      internalID: 6719255154190972713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_15
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 653
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cfc23d780ac07160800000000000000
+      internalID: 7021333956879634374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_16
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 667
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce98138cdb00bcfe0800000000000000
+      internalID: -1167838863265003028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_17
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 655
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14fe4a7a6cf77c290800000000000000
+      internalID: -7870181332613796031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_18
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 642
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47c29aef27234250800000000000000
+      internalID: 5927624621302138702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_19
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 637
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691b5c917076e6e60800000000000000
+      internalID: 7957410871805063574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_20
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 626
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1056c48b57aaf02e0800000000000000
+      internalID: -2157318273907268351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_21
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 641
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d4ce94973c5a4f0800000000000000
+      internalID: -818032831599194773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_22
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 635
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 883a0c4cce4809960800000000000000
+      internalID: 7606725923076875144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_23
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 640
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8debff7bd396dd280800000000000000
+      internalID: -9016935165124952360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_24
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 625
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7bd26f3935775da0800000000000000
+      internalID: -5956163093437162627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_25
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 642
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f489d7c9bdae0e0800000000000000
+      internalID: -2239736399494885555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_26
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 642
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371e64b3d2c29b200800000000000000
+      internalID: 196236631546978675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_27
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 639
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b9e65a9400dee40800000000000000
+      internalID: 5687202220746906489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_28
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 604
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa6ca4d9dd935850800000000000000
+      internalID: 6364604257306176173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_29
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 614
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046a0683fbbbd8580800000000000000
+      internalID: -8823189664989927872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_30
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 602
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bcc8c698903f8540800000000000000
+      internalID: 5012278342209555640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_31
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 597
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5ded3b4ca1190a0800000000000000
+      internalID: -6876685723884399181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_32
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 617
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ec503cea4540bd0800000000000000
+      internalID: -2664911969923510690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_33
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 616
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18cfe943366069b50800000000000000
+      internalID: 6599469327112404097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_34
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 618
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a76492836dd7c4b70800000000000000
+      internalID: 8884614523913848442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_35
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 604
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c54e653dbac4aaee0800000000000000
+      internalID: -1249101645773085604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_36
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 618
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf5bf9cbedcb9870800000000000000
+      internalID: 8690766318531207093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_37
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 596
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f18dc063b5675c90800000000000000
+      internalID: -7181159259721334285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_38
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 594
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0307ec3e928e15e50800000000000000
+      internalID: 6796468579292049456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_39
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 594
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5468b9698bb0180800000000000000
+      internalID: -9148015261079157301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_40
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 594
+        width: 40
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece3696636e053ff0800000000000000
+      internalID: -57123600186589490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_41
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 598
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15f5fee8af348ca0800000000000000
+      internalID: -6015613207463987940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_42
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 580
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae64b82289e005d0800000000000000
+      internalID: -3098219798392967515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_43
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 580
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36bc5b65ddd33580800000000000000
+      internalID: -8848484934153882049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_44
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 580
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47751132f99a59400800000000000000
+      internalID: 330356648634832756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_45
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 586
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05aaaafaf652b840800000000000000
+      internalID: 5238344952532608266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_46
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 584
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4a904300b703ef0800000000000000
+      internalID: -130469148390480667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_47
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 578
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e705d1128b300b80800000000000000
+      internalID: -8430673072606607389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_48
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 579
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc03a8c111198d70800000000000000
+      internalID: 9045780094628596918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_49
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 574
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1aa70ea12a3dc7a0800000000000000
+      internalID: -6355359582821832166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_50
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 578
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9175cd7ff4e708700800000000000000
+      internalID: 540570837210388249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_51
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 578
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d1b93c29219dcf50800000000000000
+      internalID: 6903333409850503639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_52
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 570
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c1328cdcb33da8f0800000000000000
+      internalID: -527708695086091833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_53
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 566
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34554de055caa610800000000000000
+      internalID: 1633334766244025406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_54
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 112
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a2050fd1612b000800000000000000
+      internalID: 50126863696145001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_55
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 85
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98cc7e02705866dd0800000000000000
+      internalID: -2493159078039663479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_56
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 85
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e3820dbc969d1010800000000000000
+      internalID: 1161249878861579237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_57
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 79
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c207f5032544640800000000000000
+      internalID: 5063262248784374859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_58
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 79
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2adac5f8ad3a73520800000000000000
+      internalID: 2681792262225833378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_59
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 53
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448401e609ad91500800000000000000
+      internalID: 367565158464112708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_60
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 63
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691f754f799a37c60800000000000000
+      internalID: 7814776248522502550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_61
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 49
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d30c8d30a70cfb90800000000000000
+      internalID: -7206876918890888235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_62
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 50
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb41cc1c967860dd0800000000000000
+      internalID: -2520178053174520644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceProjectileCartoon_63
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 51
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0ecb128adf8c780800000000000000
+      internalID: -8662394984684789599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IceProjectileCartoon_0: -3269998432202007837
+      IceProjectileCartoon_1: -6222186944187379206
+      IceProjectileCartoon_10: -7887023103140553496
+      IceProjectileCartoon_11: 1184418677595183869
+      IceProjectileCartoon_12: -1959505649488396423
+      IceProjectileCartoon_13: 4047748350929264633
+      IceProjectileCartoon_14: 6719255154190972713
+      IceProjectileCartoon_15: 7021333956879634374
+      IceProjectileCartoon_16: -1167838863265003028
+      IceProjectileCartoon_17: -7870181332613796031
+      IceProjectileCartoon_18: 5927624621302138702
+      IceProjectileCartoon_19: 7957410871805063574
+      IceProjectileCartoon_2: 408796568857399461
+      IceProjectileCartoon_20: -2157318273907268351
+      IceProjectileCartoon_21: -818032831599194773
+      IceProjectileCartoon_22: 7606725923076875144
+      IceProjectileCartoon_23: -9016935165124952360
+      IceProjectileCartoon_24: -5956163093437162627
+      IceProjectileCartoon_25: -2239736399494885555
+      IceProjectileCartoon_26: 196236631546978675
+      IceProjectileCartoon_27: 5687202220746906489
+      IceProjectileCartoon_28: 6364604257306176173
+      IceProjectileCartoon_29: -8823189664989927872
+      IceProjectileCartoon_3: -1780732229888114108
+      IceProjectileCartoon_30: 5012278342209555640
+      IceProjectileCartoon_31: -6876685723884399181
+      IceProjectileCartoon_32: -2664911969923510690
+      IceProjectileCartoon_33: 6599469327112404097
+      IceProjectileCartoon_34: 8884614523913848442
+      IceProjectileCartoon_35: -1249101645773085604
+      IceProjectileCartoon_36: 8690766318531207093
+      IceProjectileCartoon_37: -7181159259721334285
+      IceProjectileCartoon_38: 6796468579292049456
+      IceProjectileCartoon_39: -9148015261079157301
+      IceProjectileCartoon_4: 2070853592607037387
+      IceProjectileCartoon_40: -57123600186589490
+      IceProjectileCartoon_41: -6015613207463987940
+      IceProjectileCartoon_42: -3098219798392967515
+      IceProjectileCartoon_43: -8848484934153882049
+      IceProjectileCartoon_44: 330356648634832756
+      IceProjectileCartoon_45: 5238344952532608266
+      IceProjectileCartoon_46: -130469148390480667
+      IceProjectileCartoon_47: -8430673072606607389
+      IceProjectileCartoon_48: 9045780094628596918
+      IceProjectileCartoon_49: -6355359582821832166
+      IceProjectileCartoon_5: 9193062211105050277
+      IceProjectileCartoon_50: 540570837210388249
+      IceProjectileCartoon_51: 6903333409850503639
+      IceProjectileCartoon_52: -527708695086091833
+      IceProjectileCartoon_53: 1633334766244025406
+      IceProjectileCartoon_54: 50126863696145001
+      IceProjectileCartoon_55: -2493159078039663479
+      IceProjectileCartoon_56: 1161249878861579237
+      IceProjectileCartoon_57: 5063262248784374859
+      IceProjectileCartoon_58: 2681792262225833378
+      IceProjectileCartoon_59: 367565158464112708
+      IceProjectileCartoon_6: 1033071882156221680
+      IceProjectileCartoon_60: 7814776248522502550
+      IceProjectileCartoon_61: -7206876918890888235
+      IceProjectileCartoon_62: -2520178053174520644
+      IceProjectileCartoon_63: -8662394984684789599
+      IceProjectileCartoon_7: -8588760855604038572
+      IceProjectileCartoon_8: -7269011681433166551
+      IceProjectileCartoon_9: 8988887693165698640
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
