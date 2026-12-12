@@ -29,7 +29,7 @@
         <mxCell id="wave_ui" value="&lt;b&gt;WaveUI&lt;/b&gt;&lt;br&gt;số đợt + đếm ngược" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=middle;fontFamily=Arial;fontSize=21;fontColor=#111111;fontStyle=0;align=center;spacing=7;fillColor=white;strokeColor=#333333;strokeWidth=1.5;container=0;" vertex="1" parent="presentation">
           <mxGeometry as="geometry" x="909" y="40" width="278" height="70" />
         </mxCell>
-        <mxCell id="state_ui" value="&lt;b&gt;GameStateUI&lt;/b&gt;&lt;br&gt;Pause / Win / Lose / Restart" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=middle;fontFamily=Arial;fontSize=21;fontColor=#111111;fontStyle=0;align=center;spacing=7;fillColor=white;strokeColor=#333333;strokeWidth=1.5;container=0;" vertex="1" parent="presentation">
+        <mxCell id="state_ui" value="&lt;b&gt;GameStateUI&lt;/b&gt;&lt;br&gt;Start/Pause/Win/Lose/Restart" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=middle;fontFamily=Arial;fontSize=21;fontColor=#111111;fontStyle=0;align=center;spacing=7;fillColor=white;strokeColor=#333333;strokeWidth=1.5;container=0;" vertex="1" parent="presentation">
           <mxGeometry as="geometry" x="1202" y="40" width="278" height="70" />
         </mxCell>
         <mxCell id="hud" value="&lt;b&gt;HudPulse&lt;/b&gt;&lt;br&gt;hiệu ứng nhấp nháy HUD" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=middle;fontFamily=Arial;fontSize=21;fontColor=#111111;fontStyle=0;align=center;spacing=7;fillColor=white;strokeColor=#333333;strokeWidth=1.5;container=0;" vertex="1" parent="presentation">
