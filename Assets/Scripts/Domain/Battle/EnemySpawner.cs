@@ -6,7 +6,8 @@ using TowerDefense.Core;
 
 namespace TowerDefense.Domain.Battle
 {
-
+    // Lớp nghiệp vụ điều phối vòng đời các đợt quái: đếm ngược, sinh quái, chốt kết thúc đợt.
+    // Đóng vai trò Subject trong Observer Pattern: phát sự kiện cho WaveUI và GameManager.
     public class EnemySpawner : MonoBehaviour
     {
         // Singleton
@@ -19,36 +20,40 @@ namespace TowerDefense.Domain.Battle
         public event Action<bool> OnCanCallWaveChanged; // true = người chơi được bấm gọi đợt tiếp
 
         [Header("Cấu hình Quái & Tuyến đường")]
-        [SerializeField] private EnemyMovement enemyPrefab;
-        [SerializeField] private Transform[] waypoints;
+        [SerializeField] private EnemyMovement enemyPrefab; // Prefab quái dùng để sinh (cần có EnemyHealth đi kèm)
+        [SerializeField] private Transform[] waypoints; // Tuyến đường quái đi, waypoint cuối là căn cứ
 
         [Header("Cấu hình đợt quái")]
-        [SerializeField, Min(1)] private int totalWaves = 20;
-        [SerializeField] private int secondsBetweenWaves = 5;
+        [SerializeField, Min(1)] private int totalWaves = 20; // Số đợt cần vượt qua để chiến thắng
+        [SerializeField] private int secondsBetweenWaves = 5; // Số giây đếm ngược trước khi ra quái
 
-        private WaveConfig[] waveConfigs;
-        private int currentWave;
-        private bool isSpawning;
-        private bool isWaveRunning;
-        private bool allWavesCompleted;
-        private bool skipCountdown;
+        private WaveConfig[] waveConfigs; // Cấu hình từng đợt đọc từ waves.json (hoặc cấu hình dự phòng)
+        private int currentWave; // Đợt hiện tại; 0 nghĩa là chưa bắt đầu trận
+        private bool isSpawning; // true khi đang sinh quái của đợt hiện tại
+        private bool isWaveRunning; // true từ lúc bắt đầu đếm ngược đến khi diệt hết quái của đợt
+        private bool allWavesCompleted; // true khi đã vượt qua đợt cuối cùng
+        private bool skipCountdown; // true khi người chơi bấm nút để bỏ qua phần đếm ngược còn lại
 
+        // Các phương thức truy vấn chỉ đọc trạng thái, dùng cho UI và GameManager.
         public int GetCurrentWave() => currentWave;
         public int GetTotalWaves() => totalWaves;
         public bool IsAllWavesCompleted() => allWavesCompleted;
         public bool IsWaveRunning() => isWaveRunning;
         public bool CanCallNextWave() => !isWaveRunning && !allWavesCompleted;
 
+        // Giữ một Spawner duy nhất trong Scene và nạp cấu hình đợt quái.
         private void Awake()
         {
             if (Instance == null) Instance = this;
             else { Destroy(gameObject); return; }
 
+            // Số đợt thực tế không vượt quá số cấu hình đọc được từ file.
             int requestedWaves = Mathf.Max(1, totalWaves);
             waveConfigs = WaveConfigLoader.LoadWaves(requestedWaves);
             totalWaves = Mathf.Min(requestedWaves, waveConfigs.Length);
         }
 
+        // Giải phóng tham chiếu tĩnh nếu đây chính là thể hiện Singleton đang giữ.
         private void OnDestroy()
         {
             if (Instance == this) Instance = null;
@@ -68,6 +73,7 @@ namespace TowerDefense.Domain.Battle
         }
 
         // UC06_P
+        // Kiểm tra điều kiện hợp lệ (có prefab, có waypoint, không có đợt đang chạy) rồi mới chạy đợt mới.
         public void StartNextWave()
         {
             if (enemyPrefab == null)

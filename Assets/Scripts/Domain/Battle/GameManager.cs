@@ -6,35 +6,40 @@ using TowerDefense.Core;
 
 namespace TowerDefense.Domain.Battle
 {
+    // Lớp điều phối trạng thái trận đấu: chờ bắt đầu, đang chơi, tạm dừng, thắng, thua, chơi lại.
+    // Vừa là Observer (nghe BaseHealth, EnemySpawner, CombatRegistry)
+    // vừa là Subject (phát sự kiện cho GameStateUI).
     public class GameManager : MonoBehaviour
     {
         // Singleton
         public static GameManager Instance { get; private set; }
 
         public event Action<bool, string> OnGameEnded; // true = Thắng, false = Thua
-        public event Action<bool> OnPauseChanged;
+        public event Action<bool> OnPauseChanged; // true = đang tạm dừng, false = tiếp tục
         public event Action OnGameStarted; // Phát khi chuyển từ màn hình chờ sang trận đấu
 
         // true sau khi người chơi bấm Bắt đầu (hoặc Scene được tải lại bằng Chơi lại)
         public bool HasStarted { get; private set; }
 
-        [SerializeField] private BaseHealth baseHealth;
-        [SerializeField] private EnemySpawner enemySpawner;
+        [SerializeField] private BaseHealth baseHealth; // Căn cứ cần bảo vệ; máu về 0 thì thua
+        [SerializeField] private EnemySpawner enemySpawner; // Bộ sinh quái; vượt hết các đợt thì thắng
 
-        private const string BestWaveKey = "TowerDefense_BestWave";
-        private readonly BattleStatisticsObserver statistics = new BattleStatisticsObserver();
-        private bool isGameOver;
-        private bool isGameWon;
-        private bool isPaused;
+        private const string BestWaveKey = "TowerDefense_BestWave"; // Khóa lưu kỷ lục đợt cao nhất trong PlayerPrefs
+        private readonly BattleStatisticsObserver statistics = new BattleStatisticsObserver(); // Thống kê trận (quan hệ hợp thành)
+        private bool isGameOver; // true khi đã thua
+        private bool isGameWon; // true khi đã thắng
+        private bool isPaused; // true khi đang tạm dừng
 
         // Cờ dùng một lần: RestartGame() bật trước khi tải lại Scene để Scene mới tự vào trận.
         // static vì phải sống qua lần tải lại Scene; xóa ngay sau khi đọc.
         private static bool autoStartAfterReload;
 
+        // Các phương thức truy vấn chỉ đọc trạng thái trận.
         public bool IsGameOver() => isGameOver;
         public bool IsGameWon() => isGameWon;
         public bool IsPaused() => isPaused;
 
+        // Giữ một GameManager duy nhất trong Scene.
         private void Awake()
         {
             if (Instance == null) Instance = this;
@@ -90,6 +95,7 @@ namespace TowerDefense.Domain.Battle
             OnGameStarted?.Invoke();
         }
 
+        // Đăng ký nghe các sự kiện của Battle và Contracts (Observer Pattern).
         private void OnEnable()
         {
             CombatRegistry.OnEnemyKilled += statistics.OnEnemyKilledHandler;
@@ -102,6 +108,7 @@ namespace TowerDefense.Domain.Battle
             }
         }
 
+        // Hủy đăng ký đối xứng với OnEnable() để tránh rò rỉ bộ nhớ khi tải lại Scene.
         private void OnDisable()
         {
             CombatRegistry.OnEnemyKilled -= statistics.OnEnemyKilledHandler;
@@ -114,11 +121,13 @@ namespace TowerDefense.Domain.Battle
             }
         }
 
+        // Giải phóng tham chiếu tĩnh nếu đây chính là thể hiện Singleton đang giữ.
         private void OnDestroy()
         {
             if (Instance == this) Instance = null;
         }
 
+        // Đường dự phòng: quái chạm đích nhưng waypoint cuối không gắn IDamageable thì trừ máu tại đây.
         private void HandleFallbackBaseDamage(int dmg)
         {
             if (baseHealth != null) baseHealth.TakeDamage(dmg);
@@ -160,6 +169,7 @@ namespace TowerDefense.Domain.Battle
         }
 
         // Chơi lại game
+        // Xóa trạng thái tĩnh ở CombatRegistry rồi tải lại Scene; lỗi tải Scene được bắt và ghi log.
         public void RestartGame()
         {
             try
@@ -177,6 +187,7 @@ namespace TowerDefense.Domain.Battle
         }
 
         // Lấy đợt cao nhất
+        // Nếu không đọc được PlayerPrefs thì trả về đợt cao nhất của trận hiện tại.
         public int GetBestWave()
         {
             try
@@ -190,11 +201,13 @@ namespace TowerDefense.Domain.Battle
             }
         }
 
+        // Ghép chuỗi tóm tắt kết quả trận để hiển thị trên bảng Thắng/Thua.
         private string BuildEndSummary()
         {
             return $"{statistics.GetSummaryText()} | Kỷ lục: Wave {GetBestWave()}";
         }
 
+        // Chỉ ghi kỷ lục mới khi đợt đạt được lớn hơn kỷ lục cũ; lỗi ghi được bắt để không làm treo game.
         private void SaveBestWaveSafely(int wave)
         {
             try
