@@ -7,14 +7,15 @@ namespace TowerDefense.Presentation
     // Hiển thị màn hình chờ, tạm dừng, thắng/thua và nhận thao tác từ các nút.
     public class GameStateUI : MonoBehaviour
     {
-        [SerializeField] private GameManager gameManager;
-        [SerializeField] private GameObject startPanel;
-        [SerializeField] private GameObject pauseButton;
-        [SerializeField] private GameObject winPanel;
-        [SerializeField] private GameObject losePanel;
-        [SerializeField] private GameObject pausePanel;
-        [SerializeField] private TMP_Text summaryText;
+        [SerializeField] private GameManager gameManager; // Bộ điều phối trận cần theo dõi
+        [SerializeField] private GameObject startPanel; // Bảng Bắt đầu / Thoát ở màn hình chờ
+        [SerializeField] private GameObject pauseButton; // Nút tạm dừng, chỉ hiện khi đang chơi
+        [SerializeField] private GameObject winPanel; // Bảng chiến thắng
+        [SerializeField] private GameObject losePanel; // Bảng thất bại
+        [SerializeField] private GameObject pausePanel; // Bảng tạm dừng
+        [SerializeField] private TMP_Text summaryText; // Dòng tóm tắt thống kê khi kết thúc trận
 
+        // Ẩn các bảng kết thúc, đăng ký sự kiện của GameManager và hiển thị đúng bảng theo trạng thái hiện tại.
         private void Start()
         {
             if (winPanel != null) winPanel.SetActive(false);
@@ -36,6 +37,7 @@ namespace TowerDefense.Presentation
             if (hasStarted) HandlePauseChanged(gameManager.IsPaused());
         }
 
+        // Hủy đăng ký đối xứng với Start() để tránh rò rỉ bộ nhớ khi tải lại Scene.
         private void OnDestroy()
         {
             if (gameManager != null)
@@ -46,17 +48,20 @@ namespace TowerDefense.Presentation
             }
         }
 
+        // Vào trận: ẩn bảng Bắt đầu và hiện nút tạm dừng.
         private void HandleGameStarted()
         {
             if (startPanel != null) startPanel.SetActive(false);
             if (pauseButton != null) pauseButton.SetActive(true);
         }
 
+        // Hiện/ẩn bảng tạm dừng theo trạng thái nhận từ GameManager.
         private void HandlePauseChanged(bool isPaused)
         {
             if (pausePanel != null) pausePanel.SetActive(isPaused);
         }
 
+        // Kết thúc trận: ẩn các bảng khác, hiện bảng Thắng hoặc Thua kèm thống kê.
         private void ShowEndScreen(bool isVictory, string statsSummary)
         {
             if (startPanel != null) startPanel.SetActive(false);
@@ -83,11 +88,13 @@ namespace TowerDefense.Presentation
 #endif
         }
 
+        // Nút Chơi lại: chuyển lệnh xuống GameManager.
         public void OnRestartClicked()
         {
             if (gameManager != null) gameManager.RestartGame();
         }
 
+        // Nút Tạm dừng / Tiếp tục: chuyển lệnh xuống GameManager.
         public void OnPauseToggleClicked()
         {
             if (gameManager != null) gameManager.TogglePause();
