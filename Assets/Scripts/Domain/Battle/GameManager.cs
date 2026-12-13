@@ -100,7 +100,11 @@ namespace TowerDefense.Domain.Battle
         {
             CombatRegistry.OnEnemyKilled += statistics.OnEnemyKilledHandler;
             EnemyMovement.OnEnemyReachedBase += HandleFallbackBaseDamage;
-            if (baseHealth != null) baseHealth.OnBaseDestroyed += HandleLoseGame;
+            if (baseHealth != null)
+            {
+                baseHealth.OnBaseDestroyed += HandleLoseGame;
+                baseHealth.OnHealthChanged += statistics.OnBaseHealthChangedHandler; // Observer thứ hai của OnHealthChanged (cạnh BaseHealthUI)
+            }
             if (enemySpawner != null)
             {
                 enemySpawner.OnWaveChanged += statistics.OnWaveChangedHandler;
@@ -113,7 +117,11 @@ namespace TowerDefense.Domain.Battle
         {
             CombatRegistry.OnEnemyKilled -= statistics.OnEnemyKilledHandler;
             EnemyMovement.OnEnemyReachedBase -= HandleFallbackBaseDamage;
-            if (baseHealth != null) baseHealth.OnBaseDestroyed -= HandleLoseGame;
+            if (baseHealth != null)
+            {
+                baseHealth.OnBaseDestroyed -= HandleLoseGame;
+                baseHealth.OnHealthChanged -= statistics.OnBaseHealthChangedHandler;
+            }
             if (enemySpawner != null)
             {
                 enemySpawner.OnWaveChanged -= statistics.OnWaveChangedHandler;

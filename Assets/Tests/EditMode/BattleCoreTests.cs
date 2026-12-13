@@ -92,6 +92,21 @@ namespace TowerDefense.Tests.EditMode
             Assert.AreEqual(50, stats.TotalGoldEarned);
         }
 
+        // UT_P02b: Observer thống kê ghi nhận máu căn cứ, Reset() không xóa máu và chuỗi tóm tắt có máu căn cứ.
+        [Test]
+        public void UT_P02b_BattleStatisticsObserver_TracksBaseHealth()
+        {
+            var stats = new BattleStatisticsObserver();
+
+            stats.OnBaseHealthChangedHandler(20, 20);
+            stats.Reset(); // Bắt đầu trận sau khi BaseHealth đã phát máu đầy
+            stats.OnBaseHealthChangedHandler(17, 20);
+
+            Assert.AreEqual(17, stats.BaseHealthLeft);
+            Assert.AreEqual(20, stats.BaseHealthMax);
+            StringAssert.Contains("Máu căn cứ: 17/20", stats.GetSummaryText());
+        }
+
         // UT_P03: CombatRegistry gỡ quái đã chết khỏi danh sách sống và phát OnEnemyKilled đúng số vàng.
         [Test]
         public void UT_P03_CombatRegistry_NotifiesKilledAndRemovesEnemy()
