@@ -420,8 +420,8 @@
         <mxCell id="7x-7YJkymmUlcPTFhkfi-173" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="8: TakeDamage(baseDamage = 1)  (qua IDamageable)" vertex="1">
           <mxGeometry height="18" width="321" x="640" y="1231" as="geometry" />
         </mxCell>
-        <mxCell id="7x-7YJkymmUlcPTFhkfi-174" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="8.1: currentHealth −= 1; «event» OnHealthChanged → BaseHealthUI" vertex="1">
-          <mxGeometry height="22" width="380" x="1366" y="1290" as="geometry" />
+        <mxCell id="7x-7YJkymmUlcPTFhkfi-174" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="8.1: currentHealth −= 1; «event» OnHealthChanged&lt;br&gt;→ BaseHealthUI, statistics.OnBaseHealthChangedHandler()" vertex="1">
+          <mxGeometry height="34" width="330" x="1366" y="1284" as="geometry" />
         </mxCell>
         <mxCell id="7x-7YJkymmUlcPTFhkfi-175" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="9: Destroy(gameObject)  (không thưởng vàng)" vertex="1">
           <mxGeometry height="22" width="289" x="676" y="1336" as="geometry" />
