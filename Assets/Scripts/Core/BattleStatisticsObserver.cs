@@ -56,10 +56,13 @@ namespace TowerDefense.Core
             HighestWaveReached = 0;
         }
 
-        // Trả về chuỗi tóm tắt số liệu để hiển thị trên bảng kết thúc trận.
+        // Trả về chuỗi tóm tắt số liệu (mỗi chỉ số một dòng) để hiển thị trên bảng kết thúc trận.
         public string GetSummaryText()
         {
-            return $"Đợt cao nhất: {HighestWaveReached} | Quái đã diệt: {TotalEnemiesKilled} | Tổng vàng đạt được: {TotalGoldEarned}G | Máu căn cứ: {BaseHealthLeft}/{BaseHealthMax}";
+            return $"Đợt cao nhất: {HighestWaveReached}\n" +
+                   $"Quái đã diệt: {TotalEnemiesKilled}\n" +
+                   $"Tổng vàng đạt được: {TotalGoldEarned}G\n" +
+                   $"Máu căn cứ: {BaseHealthLeft}/{BaseHealthMax}";
         }
     }
 }
