@@ -453,7 +453,7 @@
         <mxCell id="7x-7YJkymmUlcPTFhkfi-184" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="16: «event» OnAllWavesCompleted() → HandleWinGame()" vertex="1">
           <mxGeometry height="18" width="340" x="1560" y="1673" as="geometry" />
         </mxCell>
-        <mxCell id="7x-7YJkymmUlcPTFhkfi-185" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="17: kiểm tra !isGameOver &amp;amp;&amp;amp; baseHealth.IsAlive" vertex="1">
+        <mxCell id="7x-7YJkymmUlcPTFhkfi-185" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="17: kiểm tra !isGameOver &amp;amp;&amp;amp; !isGameWon &amp;amp;&amp;amp; baseHealth.IsAlive" vertex="1">
           <mxGeometry height="22" width="308" x="1596" y="1732" as="geometry" />
         </mxCell>
         <mxCell id="7x-7YJkymmUlcPTFhkfi-186" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;labelBackgroundColor=default;spacingLeft=2;spacingRight=2;" value="18: IsInputLocked = true" vertex="1">

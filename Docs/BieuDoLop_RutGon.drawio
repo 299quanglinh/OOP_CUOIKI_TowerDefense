@@ -270,7 +270,7 @@
         <mxCell id="b8" parent="b6" style="line;strokeWidth=1.5;fillColor=none;strokeColor=#82B366;html=1;" value="" vertex="1">
           <mxGeometry height="8" width="440" y="236" as="geometry" />
         </mxCell>
-        <mxCell id="b9" parent="b6" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;overflow=hidden;whiteSpace=nowrap;fontFamily=Arial;fontSize=15;" value="+ StartGameSession()&lt;br&gt;+ TogglePause()&lt;br&gt;+ RestartGame()&lt;br&gt;+ GetBestWave(): int&lt;br&gt;- HandleWinGame()&lt;br&gt;- HandleLoseGame()&lt;br&gt;- SaveBestWaveSafely(wave: int)" vertex="1">
+        <mxCell id="b9" parent="b6" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;overflow=hidden;whiteSpace=nowrap;fontFamily=Arial;fontSize=15;" value="+ StartGameSession()&lt;br&gt;+ TogglePause()&lt;br&gt;+ RestartGame()&lt;br&gt;+ GetBestWave(): int&lt;br&gt;- HandleWinGame()&lt;br&gt;- HandleLoseGame()&lt;br&gt;- SaveBestWaveSafely(wave: int): bool" vertex="1">
           <mxGeometry height="148" width="440" y="240" as="geometry" />
         </mxCell>
         <mxCell id="b10" parent="1" style="swimlane;html=1;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;verticalAlign=top;startSize=32;horizontal=1;collapsible=0;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.5;swimlaneFillColor=#FFFFFF;" value="BattleStatisticsObserver" vertex="1">

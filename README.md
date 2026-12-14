@@ -3,7 +3,7 @@
 ![Unity](https://img.shields.io/badge/Unity-6000.6.8f1-black?logo=unity)
 ![C#](https://img.shields.io/badge/Language-C%23-512BD4)
 ![Architecture](https://img.shields.io/badge/Architecture-Layered-blue)
-![Unit Tests](https://img.shields.io/badge/Unit%20Tests-33-blue)
+![Unit Tests](https://img.shields.io/badge/Unit%20Tests-42-blue)
 
 **Bài tập cuối kỳ: Lập trình hướng đối tượng — MI4090**
 
@@ -95,18 +95,19 @@ Phiên bản hiện tại mặc định sử dụng LowestHealthStrategy. Hai ch
 - Sử dụng cấu hình mặc định nếu không thể đọc dữ liệu hợp lệ.
 - Quản lý thời gian chờ giữa các đợt.
 - Theo dõi số lượng quái còn sống.
+- Đếm ngược 5 giây trước mỗi đợt; người chơi có thể bấm «Ra quái ngay» để bỏ qua đếm ngược hoặc «Gọi đợt tiếp» sau khi dọn sạch một đợt.
 - Xác định điều kiện chiến thắng và thất bại.
-- Hỗ trợ tạm dừng và chơi lại trận đấu.
+- Màn hình chờ với hai nút Bắt đầu / Thoát; hỗ trợ tạm dừng và chơi lại trận đấu (chơi lại sẽ tự vào trận mới).
 
 ### 3.4. Giao diện và thống kê
 
 - Hiển thị số vàng hiện tại.
-- Hiển thị máu căn cứ.
+- Hiển thị máu căn cứ bằng chữ và thanh máu đổi màu theo lượng máu còn lại (xanh > 50%, vàng 25–50%, đỏ < 25%).
 - Hiển thị thông tin đợt quái và thời gian đếm ngược.
 - Giao diện xây dựng, nâng cấp và bán tháp.
 - Giao diện tạm dừng, chiến thắng và thất bại.
-- Thống kê số quái đã tiêu diệt và tổng vàng kiếm được.
-- Lưu đợt quái cao nhất từng đạt được bằng `PlayerPrefs`.
+- Thống kê cuối trận: đợt cao nhất, số quái đã tiêu diệt, tổng vàng kiếm được và máu căn cứ còn lại.
+- Lưu đợt quái cao nhất từng đạt được (kỷ lục) bằng `PlayerPrefs`; kỷ lục hiển thị ở màn hình chờ và trên bảng kết thúc trận (kèm thông báo khi lập kỷ lục mới).
 
 ## 4. Kiến trúc phần mềm
 
@@ -150,7 +151,7 @@ Dự án sử dụng bốn Design Pattern kinh điển thuộc GoF và hai patte
 | Design Pattern | Phân loại | Thành phần triển khai | Mục đích |
 |---|---|---|---|
 | Singleton | Creational | Wallet, BuildManager, GameManager, EnemySpawner | Quản lý instance dùng chung của các hệ thống. |
-| Observer | Behavioral | Wallet, WalletUI, BaseHealth, EnemySpawner, GameManager | Thông báo sự kiện và đồng bộ trạng thái giữa các đối tượng. |
+| Observer | Behavioral | CombatRegistry, BaseHealth, EnemySpawner, GameManager, Wallet (Subject); BattleStatisticsObserver, WalletUI, BaseHealthUI, WaveUI, GameStateUI (Observer) | Thông báo sự kiện và đồng bộ trạng thái giữa các đối tượng. |
 | Strategy | Behavioral | Tower, ITargetingStrategy, TargetingStrategies | Đóng gói và hoán đổi thuật toán lựa chọn mục tiêu. |
 | Template Method | Behavioral | Projectile, ArrowProjectile, CannonProjectile, IceProjectile | Tái sử dụng quy trình di chuyển và va chạm của đạn, đồng thời cho phép triển khai hiệu ứng riêng. |
 
@@ -184,8 +185,8 @@ Dự án sử dụng NUnit và Unity Test Framework để kiểm thử các nghi
 | File kiểm thử | Phân hệ | Số Test Case |
 |---|---|---:|
 | `DefenseCoreTests.cs` | Defense | 23 |
-| `BattleCoreTests.cs` | Battle | 10 |
-| **Tổng cộng** | | **33** |
+| `BattleCoreTests.cs` | Battle | 19 |
+| **Tổng cộng** | | **42** |
 
 ### 8.2. Phạm vi kiểm thử
 
@@ -210,6 +211,9 @@ Dự án sử dụng NUnit và Unity Test Framework để kiểm thử các nghi
 - Xử lý sát thương lên căn cứ.
 - Xử lý sự kiện căn cứ bị phá hủy.
 - Kiểm soát việc phát thưởng khi tiêu diệt quái.
+- Thống kê máu căn cứ còn lại.
+- Gọi đợt tiếp và bỏ qua đếm ngược.
+- Trạng thái của GameManager: màn hình chờ, bắt đầu trận, tạm dừng và tự vào trận sau khi chơi lại.
 
 File `TestMocks.cs` cung cấp các đối tượng giả phục vụ kiểm thử độc lập với những thành phần cụ thể của game.
 
@@ -361,7 +365,7 @@ Phạm vi hiện tại:
 - 1 loại quái vật.
 - 1 bản đồ.
 - 20 đợt quái.
-- 33 Unit Test Case.
+- 42 Unit Test Case.
 
 Các chức năng chưa được triển khai:
 
