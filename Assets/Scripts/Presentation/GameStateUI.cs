@@ -13,7 +13,9 @@ namespace TowerDefense.Presentation
         [SerializeField] private GameObject winPanel; // Bảng chiến thắng
         [SerializeField] private GameObject losePanel; // Bảng thất bại
         [SerializeField] private GameObject pausePanel; // Bảng tạm dừng
-        [SerializeField] private TMP_Text summaryText; // Dòng tóm tắt thống kê khi kết thúc trận
+        [SerializeField] private TMP_Text winSummaryText; // Thống kê hiển thị trên bảng chiến thắng
+        [SerializeField] private TMP_Text loseSummaryText; // Thống kê hiển thị trên bảng thất bại
+        [SerializeField] private TMP_Text bestRecordText; // Dòng kỷ lục trên màn hình chờ
 
         // Ẩn các bảng kết thúc, đăng ký sự kiện của GameManager và hiển thị đúng bảng theo trạng thái hiện tại.
         private void Start()
@@ -31,6 +33,8 @@ namespace TowerDefense.Presentation
 
             // Khi Chơi lại, GameManager có thể bắt đầu trước Start() của UI.
             // Đọc trạng thái hiện tại để không hiện lại bảng Bắt đầu trong trường hợp đó.
+            ShowBestRecord();
+
             bool hasStarted = gameManager != null && gameManager.HasStarted;
             if (startPanel != null) startPanel.SetActive(!hasStarted);
             if (pauseButton != null) pauseButton.SetActive(hasStarted);
@@ -69,7 +73,16 @@ namespace TowerDefense.Presentation
             if (pausePanel != null) pausePanel.SetActive(false);
             if (winPanel != null) winPanel.SetActive(isVictory);
             if (losePanel != null) losePanel.SetActive(!isVictory);
-            if (summaryText != null) summaryText.text = statsSummary;
+            if (winSummaryText != null) winSummaryText.text = statsSummary;
+            if (loseSummaryText != null) loseSummaryText.text = statsSummary;
+        }
+
+        // Hiển thị kỷ lục đợt cao nhất (đọc từ GameManager) trên màn hình chờ.
+        private void ShowBestRecord()
+        {
+            if (bestRecordText == null || gameManager == null) return;
+            int best = gameManager.GetBestWave();
+            bestRecordText.text = best > 0 ? $"Kỷ lục: Đợt {best}" : "Chưa có kỷ lục";
         }
 
         public void OnStartClicked()

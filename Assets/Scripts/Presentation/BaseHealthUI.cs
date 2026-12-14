@@ -12,6 +12,10 @@ namespace TowerDefense.Presentation
         [SerializeField] private BaseHealth baseHealth; // Căn cứ cần theo dõi máu
         [SerializeField] private TMP_Text healthText; // Dòng chữ "Căn cứ: x / y"
         [SerializeField] private Slider healthSlider; // Thanh máu trực quan
+        [SerializeField] private Image healthFill; // Phần lõi của thanh máu, đổi màu theo lượng máu còn lại
+        [SerializeField] private Color healthyColor = new Color(0.35f, 0.8f, 0.3f); // Trên 50% máu
+        [SerializeField] private Color warningColor = new Color(0.95f, 0.75f, 0.2f); // Từ 25% đến 50% máu
+        [SerializeField] private Color dangerColor = new Color(0.9f, 0.25f, 0.2f); // Dưới 25% máu
 
         // Đăng ký sự kiện và hiển thị ngay giá trị máu hiện tại.
         private void Start()
@@ -37,6 +41,11 @@ namespace TowerDefense.Presentation
             {
                 healthSlider.maxValue = max;
                 healthSlider.value = current;
+            }
+            if (healthFill != null && max > 0)
+            {
+                float ratio = (float)current / max;
+                healthFill.color = ratio > 0.5f ? healthyColor : ratio > 0.25f ? warningColor : dangerColor;
             }
         }
     }

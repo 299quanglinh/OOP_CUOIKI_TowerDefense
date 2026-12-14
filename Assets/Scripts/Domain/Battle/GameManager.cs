@@ -100,7 +100,11 @@ namespace TowerDefense.Domain.Battle
         {
             CombatRegistry.OnEnemyKilled += statistics.OnEnemyKilledHandler;
             EnemyMovement.OnEnemyReachedBase += HandleFallbackBaseDamage;
-            if (baseHealth != null) baseHealth.OnBaseDestroyed += HandleLoseGame;
+            if (baseHealth != null)
+            {
+                baseHealth.OnBaseDestroyed += HandleLoseGame;
+                baseHealth.OnHealthChanged += statistics.OnBaseHealthChangedHandler; // Observer thứ hai của OnHealthChanged (cạnh BaseHealthUI)
+            }
             if (enemySpawner != null)
             {
                 enemySpawner.OnWaveChanged += statistics.OnWaveChangedHandler;
@@ -113,7 +117,11 @@ namespace TowerDefense.Domain.Battle
         {
             CombatRegistry.OnEnemyKilled -= statistics.OnEnemyKilledHandler;
             EnemyMovement.OnEnemyReachedBase -= HandleFallbackBaseDamage;
-            if (baseHealth != null) baseHealth.OnBaseDestroyed -= HandleLoseGame;
+            if (baseHealth != null)
+            {
+                baseHealth.OnBaseDestroyed -= HandleLoseGame;
+                baseHealth.OnHealthChanged -= statistics.OnBaseHealthChangedHandler;
+            }
             if (enemySpawner != null)
             {
                 enemySpawner.OnWaveChanged -= statistics.OnWaveChangedHandler;
@@ -141,8 +149,8 @@ namespace TowerDefense.Domain.Battle
             if (enemySpawner != null) enemySpawner.StopWaves();
             CombatRegistry.IsInputLocked = true;
             Time.timeScale = 0f;
-            SaveBestWaveSafely(statistics.HighestWaveReached);
-            OnGameEnded?.Invoke(false, BuildEndSummary());
+            bool isNewRecord = SaveBestWaveSafely(statistics.HighestWaveReached);
+            OnGameEnded?.Invoke(false, BuildEndSummary(isNewRecord));
         }
 
         // Thắng khi diệt sạch Wave 20 và căn cứ còn máu
@@ -153,8 +161,8 @@ namespace TowerDefense.Domain.Battle
             isGameWon = true;
             CombatRegistry.IsInputLocked = true;
             Time.timeScale = 0f;
-            SaveBestWaveSafely(statistics.HighestWaveReached);
-            OnGameEnded?.Invoke(true, BuildEndSummary());
+            bool isNewRecord = SaveBestWaveSafely(statistics.HighestWaveReached);
+            OnGameEnded?.Invoke(true, BuildEndSummary(isNewRecord));
         }
 
         // Tạm dừng / Tiếp tục
@@ -201,14 +209,17 @@ namespace TowerDefense.Domain.Battle
             }
         }
 
-        // Ghép chuỗi tóm tắt kết quả trận để hiển thị trên bảng Thắng/Thua.
-        private string BuildEndSummary()
+        // Ghép chuỗi tóm tắt kết quả trận (mỗi chỉ số một dòng) để hiển thị trên bảng Thắng/Thua.
+        private string BuildEndSummary(bool isNewRecord)
         {
-            return $"{statistics.GetSummaryText()} | Kỷ lục: Wave {GetBestWave()}";
+            string record = $"Kỷ lục: Đợt {GetBestWave()}";
+            if (isNewRecord) record += " (Kỷ lục mới!)";
+            return $"{statistics.GetSummaryText()}\n{record}";
         }
 
         // Chỉ ghi kỷ lục mới khi đợt đạt được lớn hơn kỷ lục cũ; lỗi ghi được bắt để không làm treo game.
-        private void SaveBestWaveSafely(int wave)
+        // Trả về true nếu trận này lập kỷ lục mới.
+        private bool SaveBestWaveSafely(int wave)
         {
             try
             {
@@ -217,12 +228,14 @@ namespace TowerDefense.Domain.Battle
                 {
                     PlayerPrefs.SetInt(BestWaveKey, wave);
                     PlayerPrefs.Save();
+                    return true;
                 }
             }
             catch (Exception ex)
             {
                 Debug.LogWarning($"[GameManager] Không thể lưu kỷ lục Wave: {ex.Message}");
             }
+            return false;
         }
     }
 }
