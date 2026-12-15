@@ -206,7 +206,7 @@
         <mxCell id="d67" edge="1" parent="1" source="d18" style="edgeStyle=none;html=1;rounded=0;strokeWidth=1.5;strokeColor=#333333;fontFamily=Arial;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.1724;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.0;entryY=0.3571;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=open;endFill=0;endSize=12;dashed=1;" target="d22" value="«use»">
           <mxGeometry relative="1" y="-12" as="geometry" />
         </mxCell>
-        <mxCell id="d68" edge="1" parent="1" source="d5" style="html=1;rounded=0;strokeWidth=1.5;strokeColor=#333333;fontFamily=Arial;fontSize=14;labelBackgroundColor=#FFFFFF;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=open;endFill=0;endSize=12;dashed=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" target="d22" value="«subscribe»">
+        <mxCell id="d68" edge="1" parent="1" source="d2" style="html=1;rounded=0;strokeWidth=1.5;strokeColor=#333333;fontFamily=Arial;fontSize=14;labelBackgroundColor=#FFFFFF;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=open;endFill=0;endSize=12;dashed=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" target="d22" value="«subscribe»">
           <mxGeometry relative="1" x="0.275" y="-12" as="geometry">
             <mxPoint x="1583.54" y="164.54" as="sourcePoint" />
           </mxGeometry>
@@ -262,16 +262,16 @@
           <mxGeometry height="48" width="440" y="120" as="geometry" />
         </mxCell>
         <mxCell id="b6" parent="1" style="swimlane;html=1;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;verticalAlign=top;startSize=52;horizontal=1;collapsible=0;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=1.5;swimlaneFillColor=#FFFFFF;" value="&lt;span style=&quot;font-weight:normal;font-size:14px&quot;&gt;«singleton»&lt;/span&gt;&lt;br&gt;GameManager" vertex="1">
-          <mxGeometry height="388" width="440" x="540" y="80" as="geometry" />
+          <mxGeometry height="408" width="440" x="540" y="80" as="geometry" />
         </mxCell>
-        <mxCell id="b7" parent="b6" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;overflow=hidden;whiteSpace=nowrap;fontFamily=Arial;fontSize=15;" value="- baseHealth: BaseHealth&lt;br&gt;- enemySpawner: EnemySpawner&lt;br&gt;- statistics: BattleStatisticsObserver&lt;br&gt;- isGameOver: bool&lt;br&gt;- isGameWon: bool&lt;br&gt;- isPaused: bool&lt;br&gt;+ HasStarted: bool&lt;br&gt;+ OnGameEnded: event&lt;br&gt;+ OnPauseChanged: event" vertex="1">
-          <mxGeometry height="188" width="440" y="52" as="geometry" />
+        <mxCell id="b7" parent="b6" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;overflow=hidden;whiteSpace=nowrap;fontFamily=Arial;fontSize=15;" value="- baseHealth: BaseHealth&lt;br&gt;- enemySpawner: EnemySpawner&lt;br&gt;- statistics: BattleStatisticsObserver&lt;br&gt;- isGameOver: bool&lt;br&gt;- isGameWon: bool&lt;br&gt;- isPaused: bool&lt;br&gt;+ HasStarted: bool&lt;br&gt;+ OnGameEnded: event&lt;br&gt;+ OnPauseChanged: event&lt;br&gt;+ OnGameStarted: event" vertex="1">
+          <mxGeometry height="208" width="440" y="52" as="geometry" />
         </mxCell>
         <mxCell id="b8" parent="b6" style="line;strokeWidth=1.5;fillColor=none;strokeColor=#82B366;html=1;" value="" vertex="1">
-          <mxGeometry height="8" width="440" y="236" as="geometry" />
+          <mxGeometry height="8" width="440" y="256" as="geometry" />
         </mxCell>
         <mxCell id="b9" parent="b6" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;overflow=hidden;whiteSpace=nowrap;fontFamily=Arial;fontSize=15;" value="+ StartGameSession()&lt;br&gt;+ TogglePause()&lt;br&gt;+ RestartGame()&lt;br&gt;+ GetBestWave(): int&lt;br&gt;- HandleWinGame()&lt;br&gt;- HandleLoseGame()&lt;br&gt;- SaveBestWaveSafely(wave: int): bool" vertex="1">
-          <mxGeometry height="148" width="440" y="240" as="geometry" />
+          <mxGeometry height="148" width="440" y="260" as="geometry" />
         </mxCell>
         <mxCell id="b10" parent="1" style="swimlane;html=1;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;verticalAlign=top;startSize=32;horizontal=1;collapsible=0;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.5;swimlaneFillColor=#FFFFFF;" value="BattleStatisticsObserver" vertex="1">
           <mxGeometry height="234" width="440" x="1040" y="80" as="geometry" />
@@ -286,16 +286,16 @@
           <mxGeometry height="90" width="440" y="144" as="geometry" />
         </mxCell>
         <mxCell id="b14" parent="1" style="swimlane;html=1;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;verticalAlign=top;startSize=52;horizontal=1;collapsible=0;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=1.5;swimlaneFillColor=#FFFFFF;" value="&lt;span style=&quot;font-weight:normal;font-size:14px&quot;&gt;«singleton»&lt;/span&gt;&lt;br&gt;EnemySpawner" vertex="1">
-          <mxGeometry height="348" width="440" x="506" y="556" as="geometry" />
+          <mxGeometry height="368" width="440" x="506" y="556" as="geometry" />
         </mxCell>
-        <mxCell id="b15" parent="b14" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;overflow=hidden;whiteSpace=nowrap;fontFamily=Arial;fontSize=15;" value="- waveConfigs: WaveConfig[]&lt;br&gt;- totalWaves: int&lt;br&gt;- currentWave: int&lt;br&gt;- secondsBetweenWaves: int&lt;br&gt;- isWaveRunning: bool&lt;br&gt;+ OnWaveChanged: event&lt;br&gt;+ OnCountdownTick: event&lt;br&gt;+ OnAllWavesCompleted: event&lt;br&gt;+ OnCanCallWaveChanged: event" vertex="1">
-          <mxGeometry height="188" width="440" y="52" as="geometry" />
+        <mxCell id="b15" parent="b14" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;overflow=hidden;whiteSpace=nowrap;fontFamily=Arial;fontSize=15;" value="- waveConfigs: WaveConfig[]&lt;br&gt;- totalWaves: int&lt;br&gt;- currentWave: int&lt;br&gt;- secondsBetweenWaves: int&lt;br&gt;- isWaveRunning: bool&lt;br&gt;+ OnWaveChanged: event&lt;br&gt;+ OnCountdownTick: event&lt;br&gt;+ OnCountdownFinished: event&lt;br&gt;+ OnAllWavesCompleted: event&lt;br&gt;+ OnCanCallWaveChanged: event" vertex="1">
+          <mxGeometry height="208" width="440" y="52" as="geometry" />
         </mxCell>
         <mxCell id="b16" parent="b14" style="line;strokeWidth=1.5;fillColor=none;strokeColor=#82B366;html=1;" value="" vertex="1">
-          <mxGeometry height="8" width="440" y="236" as="geometry" />
+          <mxGeometry height="8" width="440" y="256" as="geometry" />
         </mxCell>
         <mxCell id="b17" parent="b14" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;overflow=hidden;whiteSpace=nowrap;fontFamily=Arial;fontSize=15;" value="+ RequestNextWave()&lt;br&gt;+ StartNextWave()&lt;br&gt;+ CanCallNextWave(): bool&lt;br&gt;+ StopWaves()&lt;br&gt;- SpawnSingleEnemy(config: WaveConfig)" vertex="1">
-          <mxGeometry height="108" width="440" y="240" as="geometry" />
+          <mxGeometry height="108" width="440" y="260" as="geometry" />
         </mxCell>
         <mxCell id="b18" parent="1" style="swimlane;html=1;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;verticalAlign=top;startSize=52;horizontal=1;collapsible=0;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.5;swimlaneFillColor=#FFFFFF;" value="&lt;span style=&quot;font-weight:normal;font-size:14px&quot;&gt;«static»&lt;/span&gt;&lt;br&gt;WaveConfigLoader" vertex="1">
           <mxGeometry height="92" width="440" x="1046" y="556" as="geometry" />
@@ -354,7 +354,7 @@
         <mxCell id="b36" parent="b34" style="line;strokeWidth=1.5;fillColor=none;strokeColor=#82B366;html=1;" value="" vertex="1">
           <mxGeometry height="8" width="440" y="116" as="geometry" />
         </mxCell>
-        <mxCell id="b37" parent="b34" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;overflow=hidden;whiteSpace=nowrap;fontFamily=Arial;fontSize=15;" value="+ Initialize(route: Transform[])&lt;br&gt;+ ApplySlow(percent: float, duration: float)&lt;br&gt;- ReachBase()" vertex="1">
+        <mxCell id="b37" parent="b34" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;overflow=hidden;whiteSpace=nowrap;fontFamily=Arial;fontSize=15;" value="+ Initialize(route: Transform[])&lt;br&gt;+ ApplySlow(percent: float, duration: float)&lt;br&gt;- ReachBase(lastWaypoint: Transform)" vertex="1">
           <mxGeometry height="68" width="440" y="120" as="geometry" />
         </mxCell>
         <mxCell id="b38" parent="1" style="swimlane;html=1;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;verticalAlign=top;startSize=52;horizontal=1;collapsible=0;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.5;swimlaneFillColor=#FFFFFF;" value="&lt;span style=&quot;font-weight:normal;font-size:14px&quot;&gt;«interface»&lt;/span&gt;&lt;br&gt;ISlowable" vertex="1">
