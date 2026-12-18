@@ -30,14 +30,28 @@ namespace TowerDefense.Core
             this.spawnInterval = Math.Max(0.2f, spawnInterval);
         }
 
-        // Factory method dự phòng sinh cấu hình mặc định cho Wave 1 -> 20
+        // Factory method dự phòng sinh cấu hình mặc định cho Wave 1 -> 20, khớp từng đợt với waves.json.
         // Đợt càng cao: càng nhiều quái, quái càng trâu, sinh càng dày (tối thiểu 0,45 giây).
         public static WaveConfig CreateScaled(int wave)
         {
+            // Số lượng quái tăng dần theo đợt.
             int count = 4 + wave;
-            int hp = 100 + (wave - 1) * 45;
-            int gold = 25;
+
+            // Máu quái tăng theo từng giai đoạn: +50/đợt (1-6), +60/đợt (7-16), +80/đợt (17 trở đi).
+            int hp;
+            if (wave <= 6)
+                hp = 50 * wave;
+            else if (wave <= 16)
+                hp = 300 + 60 * (wave - 6);
+            else
+                hp = 900 + 80 * (wave - 16);
+
+            // Giảm vàng thưởng từ đợt 5.
+            int gold = wave <= 4 ? 25 : 18;
+
+            // Khoảng thời gian giữa hai lần sinh quái.
             float interval = Math.Max(0.45f, 1.2f - (wave - 1) * 0.03f);
+
             return new WaveConfig(wave, count, hp, gold, interval);
         }
     }
