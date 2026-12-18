@@ -63,7 +63,7 @@ namespace TowerDefense.Tests.EditMode
             return baseHealth;
         }
 
-        // UT_P01: Công thức sinh Wave dự phòng khớp bảng dữ liệu 20 Wave (Wave 1: 5 con/100 HP; Wave 20: 24 con/955 HP).
+        // UT_P01: Công thức sinh Wave dự phòng khớp waves.json (Wave 1: 5 con/50 HP/25 vàng; Wave 20: 24 con/1220 HP/18 vàng).
         [Test]
         public void UT_P01_WaveConfig_CreateScaled_MatchesWave1AndWave20()
         {
@@ -71,9 +71,12 @@ namespace TowerDefense.Tests.EditMode
             WaveConfig w20 = WaveConfig.CreateScaled(20);
 
             Assert.AreEqual(5, w1.EnemyCount);
-            Assert.AreEqual(100, w1.EnemyHealth);
+            Assert.AreEqual(50, w1.EnemyHealth);
+            Assert.AreEqual(25, w1.RewardGold);
+
             Assert.AreEqual(24, w20.EnemyCount);
-            Assert.AreEqual(955, w20.EnemyHealth);
+            Assert.AreEqual(1220, w20.EnemyHealth);
+            Assert.AreEqual(18, w20.RewardGold);
         }
 
         // UT_P02: Observer thống kê đếm đúng số quái diệt, cộng vàng và bỏ qua vàng âm.
