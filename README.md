@@ -3,7 +3,7 @@
 ![Unity](https://img.shields.io/badge/Unity-6000.6.8f1-black?logo=unity)
 ![C#](https://img.shields.io/badge/Language-C%23-512BD4)
 ![Architecture](https://img.shields.io/badge/Architecture-Layered-blue)
-![Unit Tests](https://img.shields.io/badge/Unit%20Tests-33-blue)
+![Unit Tests](https://img.shields.io/badge/Unit%20Tests-42-blue)
 
 **Bài tập cuối kỳ: Lập trình hướng đối tượng — MI4090**
 
@@ -16,6 +16,8 @@
 | Học kỳ | 2026.1 |
 | Ngôn ngữ | C# |
 | Game Engine | Unity |
+
+[Chạy dự án và đóng gói Windows](#chay-game) · [Cấu hình đợt quái](Assets/StreamingAssets/waves.json) · [Tài liệu](Docs/)
 
 ## 1. Giới thiệu
 
@@ -54,11 +56,13 @@ Dự án tập trung vào việc vận dụng lập trình hướng đối tư�
 
 ### 3.1. Hệ thống phòng thủ (Defense)
 
-| Loại tháp | Đặc điểm |
-|---|---|
-| Arrow Tower — Tháp Cung | Gây sát thương lên một mục tiêu. |
-| Cannon Tower — Tháp Pháo | Gây sát thương diện rộng trong bán kính vụ nổ. |
-| Ice Tower — Tháp Băng | Gây sát thương kết hợp hiệu ứng làm chậm quái. |
+| Loại tháp | Giá xây | Đặc điểm |
+|---|---:|---|
+| [Tháp Cung](Assets/Prefabs/ArrowTower.prefab) | 50 vàng | Tấn công một mục tiêu. |
+| [Tháp Pháo](Assets/Prefabs/CannonTower.prefab) | 80 vàng | Gây sát thương trong vùng nổ. |
+| [Tháp Băng](Assets/Prefabs/IceTower.prefab) | 70 vàng | Gây sát thương và làm chậm quái. |
+
+Ở cấp 1, cả ba tháp có tầm bắn 3,5 đơn vị, sát thương cơ bản 25 và khoảng cách giữa hai lần bắn là 1 giây. Lần nâng cấp đầu tiên tốn 40 vàng.
 
 Các chức năng:
 
@@ -86,31 +90,32 @@ Phiên bản hiện tại mặc định sử dụng LowestHealthStrategy. Hai ch
 - Ngăn chặn các thao tác xây dựng, nâng cấp và bán tháp không hợp lệ.
 - Tự động cập nhật số dư vàng trên giao diện thông qua sự kiện.
 
-### 3.3. Hệ thống chiến đấu (Battle)
+### 3.3. Diễn biến trận đấu
 
-- Quái vật di chuyển theo tuyến đường định trước về phía căn cứ.
-- Quản lý máu, sát thương và trạng thái sống của quái.
-- Tổ chức trận đấu thành 20 đợt quái (Wave).
-- Đọc cấu hình đợt quái từ `Assets/StreamingAssets/waves.json`.
-- Sử dụng cấu hình mặc định nếu không thể đọc dữ liệu hợp lệ.
-- Quản lý thời gian chờ giữa các đợt.
-- Theo dõi số lượng quái còn sống.
-- Xác định điều kiện chiến thắng và thất bại.
-- Hỗ trợ tạm dừng và chơi lại trận đấu.
+1. Ở màn hình chờ, chọn **Bắt đầu**. Người chơi có 100 vàng và căn cứ có 20 máu.
+2. Chọn một ô trống dọc đường để xây tháp. Chọn lại ô đã xây để nâng cấp hoặc bán tháp.
+3. Trước mỗi đợt, đồng hồ đếm ngược 5 giây. Bấm **Ra quái ngay** để bỏ qua thời gian chờ.
+4. Khi đợt hiện tại đã sinh hết quái và không còn quái trên bản đồ, bấm **Gọi đợt tiếp** khi đã sẵn sàng.
+5. Bảo vệ căn cứ qua 20 đợt để chiến thắng. Nếu máu căn cứ về 0, trận đấu kết thúc ngay.
+
+[EnemySpawner](Assets/Scripts/Domain/Battle/EnemySpawner.cs) điều phối các đợt theo [waves.json](Assets/StreamingAssets/waves.json). Khi không tải được cấu hình, trò chơi dùng cấu hình dự phòng trong [WaveConfig.cs](Assets/Scripts/Core/WaveConfig.cs).
+
+| Đợt | Số Goblin | Máu mỗi Goblin | Vàng thưởng mỗi con | Khoảng cách giữa hai lần sinh |
+|---|---:|---:|---:|---:|
+| 1 | 5 | 50 | 25 | 1,2 giây |
+| 20 | 24 | 1.220 | 18 | 0,63 giây |
 
 ### 3.4. Giao diện và thống kê
 
-- Hiển thị số vàng hiện tại.
-- Hiển thị máu căn cứ.
-- Hiển thị thông tin đợt quái và thời gian đếm ngược.
-- Giao diện xây dựng, nâng cấp và bán tháp.
-- Giao diện tạm dừng, chiến thắng và thất bại.
-- Thống kê số quái đã tiêu diệt và tổng vàng kiếm được.
-- Lưu đợt quái cao nhất từng đạt được bằng `PlayerPrefs`.
+- Màn hình chờ hiển thị kỷ lục cùng hai nút **Bắt đầu** và **Thoát**.
+- Trong trận, giao diện hiển thị vàng, máu căn cứ, đợt hiện tại và đồng hồ đếm ngược. Goblin di chuyển theo đường định sẵn với hoạt ảnh chạy bốn khung hình.
+- Bảng tạm dừng cho phép tiếp tục hoặc thoát game.
+- Màn hình [chiến thắng](Assets/Sprites/UI/WinBackground.png) và [thất bại](Assets/Sprites/UI/LoseBackground.png) có hình nền riêng, hiển thị đợt cao nhất, số quái đã diệt, vàng kiếm được, máu căn cứ còn lại và kỷ lục.
+- **Chơi lại** đưa người chơi thẳng vào trận mới. Kỷ lục được lưu cục bộ bằng `PlayerPrefs` với khóa `TowerDefense_BestWave`.
 
 ## 4. Kiến trúc phần mềm
 
-Dự án tổ chức mã nguồn theo hướng kiến trúc phân tầng (Layered Architecture), kết hợp phân chia nghiệp vụ thành hai phân hệ chính: Defense và Battle.
+Các tầng logic dưới đây cùng thuộc assembly [TowerDefense.Runtime](Assets/Scripts/TowerDefense.Runtime.asmdef). Domain gồm hai phân hệ Defense và Battle. Các lớp Core không kế thừa `MonoBehaviour` nhưng vẫn dùng một số kiểu dữ liệu và API của Unity.
 
 | Tầng | Trách nhiệm |
 |---|---|
@@ -150,7 +155,7 @@ Dự án sử dụng bốn Design Pattern kinh điển thuộc GoF và hai patte
 | Design Pattern | Phân loại | Thành phần triển khai | Mục đích |
 |---|---|---|---|
 | Singleton | Creational | Wallet, BuildManager, GameManager, EnemySpawner | Quản lý instance dùng chung của các hệ thống. |
-| Observer | Behavioral | Wallet, WalletUI, BaseHealth, EnemySpawner, GameManager | Thông báo sự kiện và đồng bộ trạng thái giữa các đối tượng. |
+| Observer | Behavioral | CombatRegistry, BaseHealth, EnemySpawner, GameManager, Wallet (Subject); BattleStatisticsObserver, WalletUI, BaseHealthUI, WaveUI, GameStateUI (Observer) | Thông báo sự kiện và đồng bộ trạng thái giữa các đối tượng. |
 | Strategy | Behavioral | Tower, ITargetingStrategy, TargetingStrategies | Đóng gói và hoán đổi thuật toán lựa chọn mục tiêu. |
 | Template Method | Behavioral | Projectile, ArrowProjectile, CannonProjectile, IceProjectile | Tái sử dụng quy trình di chuyển và va chạm của đạn, đồng thời cho phép triển khai hiệu ứng riêng. |
 
@@ -181,11 +186,13 @@ Dự án sử dụng NUnit và Unity Test Framework để kiểm thử các nghi
 
 ### 8.1. Thống kê kiểm thử
 
+Số liệu dưới đây đếm các ca EditMode trong mã nguồn. Mỗi bộ tham số `[TestCase]` được tính là một ca. Xem kết quả chạy thực tế trong Test Runner.
+
 | File kiểm thử | Phân hệ | Số Test Case |
 |---|---|---:|
 | `DefenseCoreTests.cs` | Defense | 23 |
-| `BattleCoreTests.cs` | Battle | 10 |
-| **Tổng cộng** | | **33** |
+| `BattleCoreTests.cs` | Battle | 19 |
+| **Tổng cộng** | | **42** |
 
 ### 8.2. Phạm vi kiểm thử
 
@@ -210,6 +217,9 @@ Dự án sử dụng NUnit và Unity Test Framework để kiểm thử các nghi
 - Xử lý sát thương lên căn cứ.
 - Xử lý sự kiện căn cứ bị phá hủy.
 - Kiểm soát việc phát thưởng khi tiêu diệt quái.
+- Thống kê máu căn cứ còn lại.
+- Gọi đợt tiếp và bỏ qua đếm ngược.
+- Trạng thái của GameManager: màn hình chờ, bắt đầu trận, tạm dừng và tự vào trận sau khi chơi lại.
 
 File `TestMocks.cs` cung cấp các đối tượng giả phục vụ kiểm thử độc lập với những thành phần cụ thể của game.
 
@@ -226,7 +236,7 @@ Bộ kiểm thử sử dụng các kỹ thuật như:
 1. Mở project trong Unity Editor.
 2. Chọn **Window → General → Test Runner**.
 3. Chọn tab **EditMode**.
-4. Nhấn **Run All** để thực thi toàn bộ bộ kiểm thử.
+4. Nhấn **Run All** để thực thi tất cả các ca kiểm thử.
 5. Kiểm tra kết quả Passed hoặc Failed của từng Test Case.
 
 ## 9. Cấu trúc thư mục
@@ -234,6 +244,7 @@ Bộ kiểm thử sử dụng các kỹ thuật như:
 ```text
 OOP_CUOIKI_TowerDefense/
 ├── Assets/
+│   ├── Animations/
 │   ├── Prefabs/
 │   ├── Scenes/
 │   │   └── SampleScene.unity
@@ -263,6 +274,8 @@ OOP_CUOIKI_TowerDefense/
 │   │   │       └── Wallet.cs
 │   │   └── Presentation/
 │   ├── Settings/
+│   │   └── Build Profiles/
+│   │       └── Windows.asset
 │   ├── Sprites/
 │   ├── StreamingAssets/
 │   │   └── waves.json
@@ -284,38 +297,36 @@ OOP_CUOIKI_TowerDefense/
 
 Các file `.meta`, thư mục tài nguyên chi tiết, assembly definition và file cấu hình Unity được lược bỏ khỏi sơ đồ để tập trung vào cấu trúc mã nguồn chính.
 
-## 10. Hướng dẫn cài đặt và chạy dự án
+<a id="chay-game"></a>
 
-### Yêu cầu môi trường
+## 10. Chạy dự án và đóng gói trên Windows
 
-- Unity Hub.
-- Unity Editor phiên bản **6000.6.8f1**.
-- Git.
-- IDE hỗ trợ C#, chẳng hạn Visual Studio hoặc Visual Studio Code.
+### 10.1. Chạy từ mã nguồn
 
-Phiên bản Unity chính thức của project được ghi trong `ProjectSettings/ProjectVersion.txt`.
+1. Cài Unity Hub, Git và Unity Editor **6000.6.8f1** theo [ProjectVersion.txt](ProjectSettings/ProjectVersion.txt).
+2. Tải nhánh ổn định về máy bằng lệnh sau.
 
-### Cài đặt
+   ```bash
+   git clone --branch main https://github.com/299quanglinh/OOP_CUOIKI_TowerDefense.git
+   ```
 
-**Bước 1.** Clone repository:
+3. Trong Unity Hub, chọn **Add project from disk** và mở thư mục gốc chứa `Assets`, `Packages` và `ProjectSettings`.
+4. Đợi Unity nhập tài nguyên và khôi phục các gói phụ thuộc. Mở [SampleScene.unity](Assets/Scenes/SampleScene.unity).
+5. Nhấn **Play** trong Editor, sau đó chọn **Bắt đầu** trên màn hình chờ để vào trận.
 
-```bash
-git clone https://github.com/299quanglinh/OOP_CUOIKI_TowerDefense.git
-```
+### 10.2. Tạo bản Windows
 
-**Bước 2.** Mở Unity Hub, chọn **Add project from disk**.
+1. Chạy các ca EditMode theo mục 8.3 và kiểm tra kết quả trước khi đóng gói.
+2. Mở **File → Build Profiles**, chọn hồ sơ [Windows](Assets/Settings/Build%20Profiles/Windows.asset) và chuyển sang hồ sơ này nếu chưa kích hoạt.
+3. Hồ sơ dùng [danh sách scene chung](ProjectSettings/EditorBuildSettings.asset). Kiểm tra `Assets/Scenes/SampleScene.unity` được đánh dấu chọn. Giữ **Development Build** và **Script Debugging** ở trạng thái tắt khi đóng gói để phân phối.
+4. Trong [Player Settings](ProjectSettings/ProjectSettings.asset), kiểm tra tên sản phẩm `TowerDefense_OOP`, phiên bản `1.0` và kích thước mặc định 1920 × 1080.
+5. Chọn **Build**, chỉ định một thư mục trống ngoài `Assets`. Chạy thử tệp `TowerDefense_OOP.exe` trước khi nén toàn bộ thư mục đầu ra thành ZIP.
 
-**Bước 3.** Chọn thư mục gốc của dự án chứa `Assets`, `Packages` và `ProjectSettings`.
+### 10.3. Chạy bản đã đóng gói
 
-**Bước 4.** Mở project và chờ Unity import tài nguyên, khôi phục các package cần thiết.
+Giải nén toàn bộ tệp ZIP trên Windows rồi mở `TowerDefense_OOP.exe`. Giữ thư mục `TowerDefense_OOP_Data`, tệp `UnityPlayer.dll` và các thành phần đi kèm ở đúng vị trí. Người chơi không cần cài Unity Editor.
 
-**Bước 5.** Mở scene chính:
-
-```text
-Assets/Scenes/SampleScene.unity
-```
-
-**Bước 6.** Kiểm tra Console và nhấn **Play** để bắt đầu trò chơi.
+Để thay đổi thông số đợt quái, đóng trò chơi, chỉnh `TowerDefense_OOP_Data/StreamingAssets/waves.json` rồi mở lại. Khi sửa mã C# hoặc tài nguyên đã đóng gói, nhóm cần build lại và gửi bản mới cho người chơi.
 
 ## 11. Quy trình quản lý mã nguồn
 
@@ -328,7 +339,7 @@ Dự án sử dụng Git và GitHub để quản lý phiên bản và phối h�
 | `feature/*` | Phát triển chức năng theo từng phân hệ. |
 | `integration/defense-battle` | Tích hợp và kiểm thử hai phân hệ Defense và Battle. |
 
-Các thay đổi được tích hợp thông qua Pull Request.
+Nhóm dùng Pull Request để rà soát và tích hợp thay đổi giữa các nhánh.
 
 Quy ước đặt tên commit:
 
@@ -361,11 +372,10 @@ Phạm vi hiện tại:
 - 1 loại quái vật.
 - 1 bản đồ.
 - 20 đợt quái.
-- 33 Unit Test Case.
+- 42 ca kiểm thử EditMode.
 
 Các chức năng chưa được triển khai:
 
-- Menu chính.
 - Hệ thống âm thanh.
 - Lưu và tải trạng thái giữa trận đấu.
 - Nhiều bản đồ và nhiều loại quái vật.
@@ -376,7 +386,7 @@ Các chức năng chưa được triển khai:
 - Bổ sung các loại quái vật và bản đồ mới.
 - Mở rộng hệ thống tháp và hiệu ứng chiến đấu.
 - Cho phép người chơi thay đổi chiến lược lựa chọn mục tiêu.
-- Bổ sung menu chính và âm thanh.
+- Bổ sung nhạc nền và hiệu ứng âm thanh.
 - Áp dụng Object Pooling để tối ưu việc khởi tạo và hủy quái, đạn.
 - Mở rộng phạm vi Unit Test và PlayMode Test.
 - Tiếp tục cải thiện kiến trúc và giảm sự phụ thuộc giữa các thành phần.
