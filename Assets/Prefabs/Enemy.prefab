@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 3423148362305017876}
   - component: {fileID: 7498816453496677395}
   - component: {fileID: 2745251941747475191}
+  - component: {fileID: 6954224771353170182}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -83,7 +84,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 10
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 0168c517e2d4888419703d24ddff664f, type: 3}
+  m_Sprite: {fileID: 4124459952293902070, guid: 17433e86e57b827e48a7690c91fea00e, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -122,3 +123,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: TowerDefense.Runtime::TowerDefense.Domain.Battle.EnemyHealth
   maxHealth: 100
   goldReward: 25
+--- !u!95 &6954224771353170182
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1683925211490944606}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: b30ac18e28f65ffdc7e0a70d2da924d7, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage:
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
